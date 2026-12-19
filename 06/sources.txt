@@ -1,0 +1,119 @@
+Brickside 05 · Deep Cove, North Vancouver
+
+Brickside is an independent game. LEGO is a trademark of the LEGO Group,
+which does not sponsor, authorize or endorse this project.
+
+Models
+
+The LDraw.org Parts Library, release 2026-09, supplies the town parts and most
+workshop geometry. Six additional DAT files accompany the set models. See credits.txt for the authors,
+file histories and licenses. The game uses triangulated surfaces, scaled
+assemblies, new colours and simplified hidden faces. The convertible adapts
+the compact Beetle from the local GitLab project ldraw-prototype (bdc6a94).
+Eight permanent scenes use the same LDraw sets as the building workshop.
+The house and café doors are displayed open, including the attached knob
+and sign. Distant sets use simplified brick silhouettes. The streets and
+landscaping are original Brickside designs.
+The Friends template 92198c01 supplies attachment points for original
+Brickside mini-dolls. The bicycle and scooter use the 4719c01 and 15396c01
+assemblies with moving forks and wheels. The convertible adds the 3829c01
+steering assembly. Rim details and reflectors are added for visibility.
+The kayak uses hull 29110, bar 30374 and two 31990 blades.
+No physical build or connection check is implied.
+
+https://library.ldraw.org/
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/2.0/
+
+LEGO Friends scenery
+
+LDraw Official Model Repository, CC BY 2.0
+https://library.ldraw.org/omr
+https://creativecommons.org/licenses/by/2.0/
+
+Philippe Hurbain [Philo]
+3061 City Park Café, revised by Takeshi Takahashi [RainbowDolphin]
+https://library.ldraw.org/omr/sets/312
+3315 Olivia's House https://library.ldraw.org/omr/sets/314
+3930 Stephanie's Outdoor Bakery https://library.ldraw.org/omr/sets/94
+3931 Emma's Splash Pool https://library.ldraw.org/omr/sets/95
+41092 Stephanie's Pizzeria https://library.ldraw.org/omr/sets/324
+
+Takeshi Takahashi [RainbowDolphin]
+3185 Summer Riding Camp https://library.ldraw.org/omr/sets/1313
+3189 Heartlake Stables https://library.ldraw.org/omr/sets/1317
+3932 Andrea's Stage https://library.ldraw.org/omr/sets/1319
+
+Adapted through ldraw-prototype/models/modified/brickside. The models use
+the archive scenery, with separate mini-dolls, a held cake and flexible rope
+paths omitted. Nested assemblies are flattened, rotations normalised and
+embedded parts resolved to current official equivalents where available.
+Rendered thumbnails come from these adaptations. The workshop fits player builds
+to the plots and orders individual placements by base height. Counts reflect
+the placements rendered in Brickside. They can differ from retail inventories
+and printed building instructions. See credits.txt for the source checksums,
+credits and history of parts including embedded geometry.
+
+Terrain and sunlight
+
+The origin is 49.3267° N, 122.9490° W near Gallant Wharf in Deep Cove.
+The 481 × 401 crop of N49W123 has one-arcsecond grid spacing. Isolated
+spikes were filtered. The central play area is flattened. Streets, buildings,
+vegetation, docks, boats and the picnic shelter are adapted for the game.
+The shoreline is approximate. Water level and the moon are illustrative.
+https://apps.gov.bc.ca/pub/bcgnws/names/13228.html
+https://www.nvrc.ca/facilities-fields/locations-hours/community-recreation-centres/panorama-park-picnic-shelter
+
+Mapzen Terrain Tiles, accessed 19 December 2026 via AWS Open Data.
+Canada terrain data contains information licensed under the Open Government
+Licence – Canada. Global GMTED2010 and SRTM terrain data courtesy of the
+U.S. Geological Survey. ETOPO1 from NOAA.
+https://open.canada.ca/en/open-government-licence-canada
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+https://s3.amazonaws.com/elevation-tiles-prod/skadi/N49/N49W123.hgt.gz
+
+Coastline © OpenStreetMap contributors. The derived shoreline.json database
+is supplied under the Open Database License (ODbL) 1.0. It records spans of
+open water between opposite coastline crossings for each terrain scanline.
+The row and column offsets refer to the northwest corner of N49W123.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://www.openstreetmap.org/#map=14/49.3267/-122.9490
+
+Earth Twin by uwarring82, revision 4163cec, supplies solar.js unchanged.
+It calculates the solar direction from UTC and coordinates. It does not
+include atmospheric refraction or a mountain horizon correction.
+https://github.com/uwarring82/earth-twin/blob/4163cec/src/solar.js
+
+Weather
+
+The local clock follows Pacific time in North Vancouver, UTC−7 from
+8 March 2026. The default weather varies with the season and time of day.
+This is a simulation. Sun, sunset, night, rain and snow are fixed presets.
+https://news.gov.bc.ca/releases/2026AG0013-000209
+
+The hourly archive covers 14 July 2026 in Deep Cove, 07:00 UTC on 14 July
+to 06:00 UTC on 15 July. It contains model forecasts from Environment and
+Climate Change Canada (GEM HRDPS Continental) provided via Open-Meteo.
+The nearest model grid cell can differ from the waterfront location.
+https://open-meteo.com/en/docs/historical-forecast-api
+https://open-meteo.com/en/docs/gem-api
+
+The optional current snapshot uses Open-Meteo model data for the fixed town
+coordinates. It needs a connection, makes one request per tap and does not
+refresh automatically. It is unavailable on the offline Mac server. The game
+never reads your location. Weather rendering is illustrative.
+Weather data via Open-Meteo, CC BY 4.0. Values have been selected and
+formatted for play. Wind and precipitation drive visual effects.
+https://open-meteo.com/
+https://open-meteo.com/en/docs
+https://creativecommons.org/licenses/by/4.0/
+
+Ambient sound
+
+The game synthesises wind, water, rain, wildlife and rolling tyres locally
+through Web Audio. Weather, sun altitude and position control the mix.
+
+Three.js, fonts and the German voice recordings retain their existing
+credits in ../lib/ and ../04/audio/README.md.

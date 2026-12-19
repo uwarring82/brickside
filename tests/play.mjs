@@ -20,7 +20,7 @@ const mime = {
 const server = createServer(async (req, res) => {
   // Serve just the static game files, even when invoked from outside the repo.
   const path = req.url.replace(/\/$/, '/index.html')
-  const match = /^\/(?:01|02|03|04\/audio|05|lib)\/[\w.-]+\.(html|js|css|woff2|json|mp3|png)$/.exec(path)
+  const match = /^\/(?:01|02|03|04\/audio|05|06|lib)\/[\w.-]+\.(html|js|css|woff2|json|mp3|png)$/.exec(path)
   if (match) {
     try {
       const file = await readFile(new URL('..' + path, import.meta.url))
@@ -528,4 +528,155 @@ test('05 · Friends streets, walkable doors and numbered plots through the far e
   await tap('Bauteam')
   await page.locator('.draft').getByText('Ahornweg 3').waitFor({ timeout: 6000 })
   assert.deepEqual(errors, [])
+})
+
+test('06 · touch building, separate saves, weather, playground and launch', async (t) => {
+  const page = await browser.newPage({
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    isMobile: true,
+    reducedMotion: 'reduce',
+  })
+  t.after(() => page.close())
+  page.setDefaultTimeout(75000)
+  const errors = []
+  page.on('pageerror', (e) => errors.push(e.message))
+  page.on('console', (m) => {
+    if (m.type() === 'error') errors.push(m.text())
+  })
+  const tap = (name) => page.getByRole('button', { name, exact: true }).tap()
+  const ready = () => page.waitForSelector('[data-ready]')
+  const lot = async () => {
+    await tap('Stadtplan')
+    await page.locator('button[data-lot="12"]').tap()
+    await tap('Selbst bauen')
+  }
+  const state = () => page.evaluate(() => JSON.parse(localStorage['brickside.06.town']).plots)
+  await page.addInitScript(() => {
+    localStorage['brickside.05.town'] = JSON.stringify({ plots: [{ lot: 0, kind: 'garden', color: 'pink' }] })
+  })
+  await page.goto(origin + '/06/')
+  await ready()
+  await lot()
+  await tap('Blau')
+  await page.touchscreen.tap(155, 348)
+  await tap('Setzen')
+  await tap('Drehen')
+  await tap('Setzen')
+  const plots = await state()
+  assert.equal(plots[0].kind, 'garden')
+  assert.equal(plots[11].bricks.length, 2)
+  assert.equal(plots[11].bricks[0][4], 4)
+  assert.notEqual(plots[11].bricks[0][0], 7)
+  assert.equal(plots[11].bricks[1][3], 1)
+  await tap('Fertig')
+  await page.reload()
+  await ready()
+  assert.deepEqual(await state(), plots)
+  await lot()
+  await tap('Zurück')
+  assert.equal((await state())[11].bricks.length, 1)
+  await tap('Fertig')
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage['brickside.05.town']).plots.length), 1)
+  await page.keyboard.press('t')
+  await tap('Schnee')
+  for (const [where, action, leave] of [
+    ['Zedernweg'],
+    ['Spielplatz', 'Schaukeln', 'Absteigen'],
+    ['Spielplatz', 'Rutschen', 'Absteigen'],
+    ['Kajaksteg', 'Kajak fahren', 'Zum Steg'],
+  ]) {
+    await tap('Stadtplan')
+    await tap(where)
+    if (action) {
+      await tap(action)
+      await page.waitForSelector('.playing', { state: 'attached' })
+      await tap(leave)
+      await page.waitForSelector('.playing', { state: 'detached' })
+    }
+  }
+  await tap('Bauteam')
+  await tap('Leuchtturm')
+  await tap('Bauplan ansehen')
+  await page.waitForSelector('.partCount')
+  assert.deepEqual(errors, [])
+})
+
+test('06 · complete slide, swing damping, steering, return, hull motion, snow prints and kit bounds', async (t) => {
+  const page = await browser.newPage()
+  t.after(() => page.close())
+  // A small same-origin page supplies the import map without a rendering loop.
+  await page.route('**/06/fixture.html', (route) =>
+    route.fulfill({
+      contentType: 'text/html',
+      body: '<script type="importmap">{"imports":{"three":"../lib/three-r160.js"}}</script><body></body>',
+    }),
+  )
+  await page.goto(origin + '/06/fixture.html')
+  const result = await page.evaluate(async () => {
+    const T = await import('three')
+    const { outings } = await import('./outings.js')
+    const { kayak } = await import('./marina.js')
+    const { kit } = await import('./kits.js')
+    const { footprints } = await import('./snow.js')
+    const camera = new T.PerspectiveCamera(),
+      scene = new T.Scene(),
+      pivot = new T.Group(),
+      launch = kayak(0xaabb00, true),
+      fleet = [new T.Group()]
+    launch.position.set(-45.4, -0.424, 29.95)
+    scene.add(pivot, launch, ...fleet)
+    const exits = []
+    const trip = outings({
+      scene,
+      camera,
+      launch,
+      pivot,
+      fleet,
+      config: {},
+      t: (de) => de,
+      say() {},
+      leave: (id) => exits.push(id),
+    })
+    const advance = (n, f = 0, s = 0) => {
+      while (n-- && trip.mode) {
+        trip.water(1 / 60, 8)
+        trip.move(1 / 60, f, s)
+      }
+    }
+    trip.enter('slide')
+    advance(480)
+    trip.enter('swing')
+    advance(45)
+    const peak = Math.abs(pivot.rotation.x)
+    advance(1200)
+    const residual = Math.abs(pivot.rotation.x)
+    trip.exit()
+    trip.enter('paddle')
+    const before = fleet[0].position.clone()
+    advance(240, 1)
+    const x = launch.position.x
+    advance(48, 1, -1)
+    const z = launch.position.z
+    const sail = fleet[0].position.distanceTo(before)
+    trip.exit()
+    const ground = new T.Group()
+    const prints = footprints(scene, ground, () => false)
+    prints.update(0.1, true)
+    prints.step({ x: 0, z: 0 }, 0.68, 0)
+    const count = scene.children.at(-1).count
+    prints.update(0.1, false)
+    const clear = scene.children.at(-1).count
+    const bounds = ['beacon', 'lodge', 'rescue'].map((k) =>
+      new T.Box3().setFromObject(kit(k), true).getSize(new T.Vector3()).toArray(),
+    )
+    return { bounds, peak, residual, exits, x, z, sail, home: launch.position.x, count, clear }
+  })
+  assert.deepEqual(result.exits, ['slide', 'swing', 'paddle'])
+  assert.ok(result.peak > 0.38 && result.residual < 0.08)
+  assert.ok(result.x < -52 && result.z < 29 && result.sail > 1)
+  assert.equal(result.home, -45.4)
+  assert.equal(result.count, 2)
+  assert.equal(result.clear, 0)
+  for (const [w, h, d] of result.bounds) assert.ok(w <= 8 && d <= 6 && h > 3, JSON.stringify(result.bounds))
 })

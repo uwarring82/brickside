@@ -4,6 +4,19 @@
 
 Walk around a fictional brick town on the shore of **Deep Cove, North Vancouver**, overlooking Indian Arm. Start beside Bo and Mila, follow the pier to see the sailboats, or cross the street for the café. German opens by default. Tap **? → English** to switch.
 
+## 06 · Vom Spielplatz in die Bucht / From the playground to the cove
+
+[**06 spielen / Play 06**](06/) · [05 behalten / Return to 05](05/)
+
+- **Stadtplan → Spielplatz**. Wähle Schaukeln und bewege den Stick im Takt vor und zurück. Beim Rutschen klettert deine Figur selbst die Leiter hoch.
+- **Stadtplan → Kajaksteg**. Tippe auf Kajak fahren. Paddle geradeaus, bis du am Steg vorbei bist. Lenke dann mit dem Stick oder A und D. Zum Steg holt dich zurück.
+- **Stadtplan → freier Bauplatz → Selbst bauen**. Wähle Farbe und Größe, tippe auf eine Noppe und bestätige mit Setzen. Drehen richtet den Stein aus. Ansicht dreht die Kamera. Zurück entfernt den letzten Stein. Fertig beendet die Arbeit. Du kannst später weiterbauen.
+- **Zedernweg** führt von der Kreuzung am Reitcamp zur Waldschleife. Probiere bei Schnee den Blick auf deine Fußspuren. Beim Bauteam gibt es drei eigene Brickside-Bausätze mit Leuchtturm, Waldhütte und Tierrettung.
+
+Choose **Playground** on the map to swing or slide. Pump with the stick or W/S. At **Kayak dock**, choose **Paddle**, move forward past the dock, then steer with the stick or A/D. **Return to dock** ends the trip. Follow **Cedar Drive** from the riding camp junction to the forest turnaround. Select **Snow**, walk, turn around and look down to see the tracks fill in.
+
+Open a vacant plot from the map or its numbered sign. Choose **Build by hand**, pick a colour and size, tap a stud and press **Place**. Rotate the brick or change the view before placement. Undo removes the last brick. Done returns to the street. Every placement saves locally. Revisit the plot to continue. Builders also offers three original Brickside kits alongside the eight existing Friends models.
+
 ## 05 · Deep Cove, British Columbia
 
 Die acht LEGO-Friends-Modelle aus der LDraw-Werkstatt stehen jetzt direkt in der Stadt. Beim Hafen findest du das Familienhaus, das City Park Café, die Pizzeria und den Reiterhof. Gegenüber liegen die Gartenbäckerei, das Planschbecken und die Konzertbühne. Folge dem **Ahornweg** bis zum Reitcamp. Der **Waldweg** führt zurück zum Brunnen.
@@ -53,6 +66,7 @@ Die [LDraw-Modelle](05/sources.txt) enthalten die Szenerie der jeweiligen Sets. 
 
 | Stage | What to try |
 | --- | --- |
+| [06 · Out on the water](06/) | Swing, slide, build by hand, paddle the inlet and follow Cedar Drive into the forest. |
 | [05 · Deep Cove](05/) | Visit eight LEGO Friends sets, follow the road to the riding camp and build on twelve plots. Change the weather or try the hourly forecast replay. |
 | [04 · German voices](https://uwarring82.github.io/brickside/04/) | Hear Bo and Mila discuss the kit, the plan, approval, construction and undo. Mute or repeat a line. |
 | [03 · The building crew](https://uwarring82.github.io/brickside/03/) | Talk to Bo and Mila. Review, rotate and revise a model. Choose one of three plots and explicitly approve construction. |

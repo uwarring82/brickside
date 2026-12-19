@@ -10,7 +10,16 @@ The public site follows the root of `main` through GitHub Pages. Each numbered d
 | 02 | Avatar editor, local preferences and three vehicles | [89f9807](https://github.com/uwarring82/brickside/commit/89f9807cdce80a7e597c99c7d7403a07cd91f747) |
 | 03 | Talk, design, review, approve, build and undo | [03/](03/) |
 | 04 | German speech, replay and mute | [04/](04/) and [mac/](mac/) |
-| 05 | LDraw figures, vehicles, eight Friends landmarks, twelve building lots, Deep Cove terrain, weather and local clock. Default for the root and Mac edition | [05/](05/) |
+| 05 | LDraw figures, vehicles, eight Friends landmarks, twelve building lots, Deep Cove terrain, weather and local clock. Default for the Mac edition | [05/](05/) |
+
+## Release 06 · Public browser game
+
+The root opens [06](06/). Prior directories and the Mac service are unchanged. The first 06 visit copies validated plots from 05 (fallback 04 or 03) to `brickside.06.town`. Builds under construction in 05 transfer as complete. Avatar, sound, weather and view preferences remain shared. No new network service or credentials.
+
+- `grid.js` validates five-integer placement records [column, row, shape index, quarter turn, colour index]. Replay computes the first supported level on a 16 × 12 plate. Maximum 256 bricks and ten courses per lot. Overhangs require one attached stud. There is no structural solver. Edit a custom site via `bench.js`. Undo the last brick there. The crew replacement dialog can replace a manual model and its own undo restores that model. New manual edits retire older crew undo entries for the same site.
+- `outings.js` controls the seat pivot, damped pendulum, timed climb, gravity along the segmented chute, moving hulls and steering. The playable boat launches along a narrow straight channel. The paddle area is bounded. Return to dock resets the boat. Sailboat paths follow wind-scaled loops. Water physics and limb contacts are approximations.
+- `landscape.js` uses a local sun shadow map and a cached overhead depth pass for snow exposure. The roof pass omits moving vehicles. Powder is a surface shader, with no added volume. Shoe marks sample ground elevation on foot and fade over 32 simulation seconds. No persistent weather history. Cedar Drive is fictional and the terrain blend accommodates its turnaround.
+- Run `node --test tests/cove.mjs` and with Playwright and Chromium installed run `node --test --test-name-pattern="06 ·" tests/play.mjs`. Physical iPhone frame rate, battery consumption and GPU memory still need device checks. To extend to the optional Mac workshop, update its static route allowlist and model schema together and rerun sandbox tests.
 
 ## Deep Cove release 05
 
