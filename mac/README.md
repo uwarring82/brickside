@@ -1,14 +1,16 @@
-# Brickside 04 · Lokale Bauwerkstatt auf dem Mac
+# Brickside 05 · Lokale Bauwerkstatt auf dem Mac
+
+**Deep Cove, North Vancouver** · Mit **T** wechselst du zwischen der Ortszeit mit simuliertem Wetter, fünf Wetterszenen und dem Stundenarchiv. Die lokale Werkstatt lädt keine Wetterdaten aus dem Internet. Press **T** for weather scenes and the archive. The Mac workshop keeps weather offline. The German audio still comes from `04/audio/`.
 
 [English instructions](#english) · [Schnittstelle und Tests](#checks)
 
 Auf dem Mac können Baumeister und Architektin eine Idee auf Deutsch oder Englisch besprechen. Das lokale Modell liefert eine kurze Antwort und einen Vorschlag für Bausatz, Farbe und Grundstück. Nur das Spiel kann den Vorschlag nach deiner Entscheidung umsetzen. Die öffentliche Website hat keinen Zugang zu diesem Dienst.
 
-**Stimmen.** Die öffentliche und die lokale Version 04 enthalten 18 vorab mit Speechify erzeugte deutsche Sätze als MP3-Dateien. Weder Browser noch Mac-Server kontaktieren Speechify. Neue Modellantworten lassen sich auf Wunsch mit einer verfügbaren lokalen Gerätestimme vorlesen. Dafür brauchst du kein Mikrofon. Zum Vergleich bleibt Version 03 unter `http://127.0.0.1:8765/03/` erreichbar.
+**Stimmen.** Die öffentliche und die lokale Version 05 enthalten 18 vorab mit Speechify erzeugte deutsche Sätze als MP3-Dateien. Weder Browser noch Mac-Server kontaktieren Speechify. Neue Modellantworten lassen sich auf Wunsch mit einer verfügbaren lokalen Gerätestimme vorlesen. Dafür brauchst du kein Mikrofon. Zum Vergleich bleibt Version 03 unter `http://127.0.0.1:8765/03/` erreichbar.
 
 ## Einrichtung
 
-1. Öffne den Ordner des vollständigen Brickside-Checkouts im Terminal. Darin liegen `04/`, `lib/` und `mac/`. Du brauchst Python 3, einen WebGL-Browser und für das Gespräch eine aktuelle Version von [Ollama für macOS](https://docs.ollama.com/macos) mit einem bereits installierten mehrsprachigen GGUF-Chatmodell. Die folgenden Befehle verwenden [qwen2.5:7b](https://ollama.com/library/qwen2.5:7b) als Beispiel. Die Programme und Modelldateien werden separat eingerichtet. Der Server lädt sie nicht herunter.
+1. Öffne den Ordner des vollständigen Brickside-Checkouts im Terminal. Darin liegen `05/`, `04/`, `lib/` und `mac/`. Du brauchst Python 3, einen WebGL-Browser und für das Gespräch eine aktuelle Version von [Ollama für macOS](https://docs.ollama.com/macos) mit einem bereits installierten mehrsprachigen GGUF-Chatmodell. Die folgenden Befehle verwenden [qwen2.5:7b](https://ollama.com/library/qwen2.5:7b) als Beispiel. Die Programme und Modelldateien werden separat eingerichtet. Der Server lädt sie nicht herunter.
 2. Beende eine eventuell laufende Ollama-App. Starte im ersten Terminal einen eigenen lokalen Dienst mit deaktivierter Cloud und ohne Protokollierung der Anfrageninhalte. Lass das Fenster offen.
 
 ```sh
@@ -22,7 +24,7 @@ OLLAMA_HOST=127.0.0.1:11434 ollama list
 python3 mac/server.py --model qwen2.5:7b
 ```
 
-4. Gib im Browser auf demselben Mac exakt `http://127.0.0.1:8765/04/` ein. Mit „Ich wünsche mir ein blaues Baumhaus im Park“ lässt sich der Vorschlag prüfen. Schau dir Farbe, Ort und Bausatz vor dem Bauen an. Mit **Ctrl+C** in beiden Terminals enden die Dienste.
+4. Gib im Browser auf demselben Mac exakt `http://127.0.0.1:8765/05/` ein. Mit „Ich wünsche mir ein blaues Baumhaus im Park“ lässt sich der Vorschlag prüfen. Schau dir Farbe, Ort und Bausatz vor dem Bauen an. Mit **Ctrl+C** in beiden Terminals enden die Dienste.
 
 **Optionales Mikrofon.** Für lokale Spracherkennung brauchst du [whisper.cpp](https://github.com/ggml-org/whisper.cpp) mit `whisper-cli` im Suchpfad und eine [mehrsprachige Modelldatei](https://github.com/ggml-org/whisper.cpp/blob/master/models/README.md) auf dem Mac. Verwende für Deutsch eine Variante ohne `.en`. Starte den Python-Server mit dem tatsächlichen Dateipfad neu und erlaube dem Browser bei Bedarf den Mikrofonzugriff.
 
@@ -39,9 +41,9 @@ Unter `http://127.0.0.1:8765/api/status` zeigt `model` die Verfügbarkeit des lo
 
 The local builder and architect can discuss a toy design in English or German. A reply can propose a kit, a colour and a plot. Only the game can place a build after the player decides. The public website has no access to the local service.
 
-**Voices.** The public and local editions of 04 include 18 fixed German lines synthesised in advance with Speechify. Neither the browser nor the Mac server contacts Speechify. New local model replies can be read aloud on demand by an available on-device voice. Playback needs no microphone. For comparison, the earlier game remains at `http://127.0.0.1:8765/03/`.
+**Voices.** The public and local editions of 05 include 18 fixed German lines synthesised in advance with Speechify. Neither the browser nor the Mac server contacts Speechify. New local model replies can be read aloud on demand by an available on-device voice. Playback needs no microphone. For comparison, the earlier game remains at `http://127.0.0.1:8765/03/`.
 
-1. Open a complete Brickside checkout in Terminal with `04/`, `lib/` and `mac/` side by side. Use Python 3, a WebGL browser and a current [Ollama for macOS](https://docs.ollama.com/macos) with a multilingual GGUF chat model already installed. [qwen2.5:7b](https://ollama.com/library/qwen2.5:7b) is an example. Install programs and weights separately. The server downloads nothing.
+1. Open a complete Brickside checkout in Terminal with `05/`, `04/`, `lib/` and `mac/` side by side. Use Python 3, a WebGL browser and a current [Ollama for macOS](https://docs.ollama.com/macos) with a multilingual GGUF chat model already installed. [qwen2.5:7b](https://ollama.com/library/qwen2.5:7b) is an example. Install programs and weights separately. The server downloads nothing.
 2. Quit any running Ollama app. Start a dedicated local daemon in one terminal with cloud features and request-body debugging off. Leave it running.
 
 ```sh
@@ -55,7 +57,7 @@ OLLAMA_HOST=127.0.0.1:11434 ollama list
 python3 mac/server.py --model qwen2.5:7b
 ```
 
-4. Type `http://127.0.0.1:8765/04/` exactly into the same Mac's browser. Try “I'd like a blue treehouse in the park.” Check the proposed colour, plot and kit before building. Stop both terminals with **Ctrl+C**.
+4. Type `http://127.0.0.1:8765/05/` exactly into the same Mac's browser. Try “I'd like a blue treehouse in the park.” Check the proposed colour, plot and kit before building. Stop both terminals with **Ctrl+C**.
 
 **Optional microphone.** Install [whisper.cpp](https://github.com/ggml-org/whisper.cpp) with `whisper-cli` on your PATH and a local [multilingual model](https://github.com/ggml-org/whisper.cpp/blob/master/models/README.md). English-only `.en` models do not support German. Restart the Python server with the actual local file path. Grant the browser microphone access if you want to dictate.
 
@@ -85,13 +87,13 @@ python3 -B -m unittest discover -s mac -v
 
 | Request | Behaviour |
 | --- | --- |
-| `GET /` | Redirects to `/04/`. Only static files under `04/`, `03/` and `lib/` are served. |
+| `GET /` | Redirects to `/05/`. Only static files under `05/`, `04/`, `03/` and `lib/` are served. |
 | `GET /04/audio/*.mp3` | Serves `audio/mpeg` with single byte ranges for seeking. Valid ranges return 206 and unsatisfiable ranges return 416. |
 | `GET /api/status` | Returns boolean `model` and `voice`. |
 | `POST /api/plan` | Takes `text` (1–480 characters), `lang` (de/en), `role` (architect/builder) and `current` (null or an object containing kind, color, lot). Returns these three proposal fields plus a plain-text `reply` of up to 180 characters. |
 | `POST /api/listen` | Takes `lang` and `audio` (base64 WAV with a 44-byte PCM header, mono, 16 kHz, signed 16-bit, up to 15 seconds). Returns `text`. The in-game recorder stops at 12 seconds. |
 
-Each proposal field may be null. Kits are `ice`, `stage`, `garden`, `treehouse`. Colours are `pink`, `teal`, `gold`, `purple`, `blue`. Plots are 0 for West Square, 1 for East Square and 2 for the park. A turn carries the current design and one message. No previous dialogue is replayed.
+Each proposal field may be null. Kits are `ice`, `stage`, `garden`, `treehouse`. Colours are `pink`, `teal`, `gold`, `purple`, `blue`. Friends scenery uses the string IDs `3061`, `3315`, `3932`, `41092`, `3189`, `3185`, `3930` and `3931` with colour `original`. Plots are zero-based. West Square, East Square and the park keep indices 0 to 2. Maple Way 1–4 (Ahornweg) uses indices 3–6. Forest Lane 1–5 (Waldweg) uses indices 7–11. The number on each sign is the index plus one. A turn carries the current design and one message. No previous dialogue is replayed.
 
 POST requests require JSON from the exact game origin. Only one inference or transcription runs at a time. Busy returns 429. Unavailable engines and rejected model replies return 503. The local model call has a 40-second socket timeout and the speech process a 30-second limit. No CORS, authentication tokens, tools, downloads, proxying or cloud fallback are provided.
 

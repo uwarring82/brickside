@@ -9,17 +9,51 @@ The public site follows the root of `main` through GitHub Pages. Each numbered d
 | 01 | Walk, touch, shops, home, park and pond | [b2b1db8](https://github.com/uwarring82/brickside/commit/b2b1db8b5eb96f08c934aa609b997f66e1eb6ec1) |
 | 02 | Avatar editor, local preferences and three vehicles | [89f9807](https://github.com/uwarring82/brickside/commit/89f9807cdce80a7e597c99c7d7403a07cd91f747) |
 | 03 | Talk, design, review, approve, build and undo | [03/](03/) |
-| 04 | German speech, replay and mute. Default for Pages and the Mac edition | [04/](04/) and [mac/](mac/) |
+| 04 | German speech, replay and mute | [04/](04/) and [mac/](mac/) |
+| 05 | LDraw figures, vehicles, eight Friends landmarks, twelve building lots, Deep Cove terrain, weather and local clock. Default for the root and Mac edition | [05/](05/) |
+
+## Deep Cove release 05
+
+The static game includes its geometry, terrain, solar model and forecast replay. German speech reuses the pinned 04 audio. The 05 save starts with a sanitised copy of 04, or 03 when 04 is absent. The Mac server also serves both earlier workshop editions. Its same-origin policy is unchanged. Only the ordinary static edition offers an explicit one-shot request to Open-Meteo.
+
+- `ldraw.js` decodes indexed meshes. Positions are thousandths of an LDraw unit and normals are signed multiples of 1/127. Colour 16 inherits the chosen paint. Part axes are converted per assembly. The convertible uses 150 placements from the compact Beetle below the roofline.
+- `models.js` uses the Friends mini-doll template 92198c01 for attachment points. The printed tops keep their patterns when recoloured. Wheel pivots, handlebars and the steering wheel are separate from the baked chassis.
+- `driving.js` integrates a rear-axle bicycle model and uses Ackermann angles for the car. Wheel roll comes from accepted arc length divided by tyre radius. `tests/driving.mjs` checks forward and reverse travel, obstacles, self-centring and inside versus outside wheels. The exterior camera follows the player and can orbit independently of steering.
+- `ambience.js` builds a local Web Audio graph after a gesture. It responds to the shore and fountain, weather, daylight, indoor locations and vehicle speed. Dialogs fade it out and hidden tabs suspend playback. The ambient toggle is independent of the voice control.
+- `landscape.js` interpolates the elevation grid, levels the walking area and blends the shore into the relief. The origin near Gallant Wharf lies between posts at 49.3267° N, 122.9490° W. Scene +Z points north and −X points east. The map follows the camera at yaw zero, looking south. The OSM shoreline is distributed separately in `shoreline.json` as east-west water intervals per HGT row. One scene metre represents one local metre for the terrain. Exact cadastral positions and surveyed bathymetry are outside this model.
+- `layout.js` defines the three junctions, the map and driving limits, eight landmarks and twelve stable lot indices. The two streets extend 82 metres inland from the central junction to the riding camp. The first three plots keep their save keys. The old park pad moves four metres away from the extended roadway. The five plots facing Forest Lane rotate a half turn, including the build camera. Keep `mac/server.py` and the lot parser in sync with this list.
+- `buildings.js` uses each LDraw model once in the fixed scene at 0.017 metres per LDraw unit. For the house and café only, the front door and its attached pieces are turned on their hinges. Per-part boxes determine walking obstacles and overhead cover. Distant scenery uses oriented boxes for the bricks. User-created builds still fit a single site.
+- `assembly.js` loads shared geometry and the local sets once, then instances each part and colour combination. The archive transforms are preserved relative to the set. Placement order is stable by lower surface height. `construction.js` animates a single part, supports manual steps and stores the last settled index per lot. Dialogs suspend builds. Replacing or undoing a plot cancels its active animation. The finished voice line runs only after the final placement. `tests/friends.mjs` checks the allowlist, source records and mesh references.
+- `weather.js` separates the default seasonal simulation, fixed presets, archived GEM HRDPS forecast and current model snapshots. The local and snapshot modes update the sun every minute. The clock uses [BC Pacific time](https://news.gov.bc.ca/releases/2026AG0013-000209), UTC−7 since March 2026, even with older time zone databases. Earth Twin uses UTC. Outside its 2000–2030 range the rendering uses the matching date in 2028. A stale or failed request leaves the previous scene in place.
+- `tests/play.mjs` covers the offline path, archive, stale and fresh snapshots with mocked responses, model and terrain data integrity, save migration, crew, pier, garage, driving views and Web Audio output. `tests/sandbox.mjs` runs the Mac flow on an ephemeral port with a test-only origin substitution.
+
+### Recreate 05 assets
+
+No generation step is needed to play. To regenerate, use Python 3.11+ and the local GitLab checkout of `ldraw-prototype` at `52b6b2651f1840ecc3d41aff7ec6edea9bbd6ae8` (branch `brickside-deep-cove`) with its pinned 2026-09 library under `.cache/library/ldraw`. The model sources are in `models/modified/brickside`. The first command below recreates those eight attributed LDR files and their six additional DAT files from the gallery and six checksum-pinned OMR downloads. Skip it when the files are already available. The exporter uses Brickroom's PartLibrary reader. It records the LDR paths, source digests and transforms in `05/kits.json`. The game runs from its static export without direct filesystem or external LDraw access. Copy [Earth Twin solar.js](https://github.com/uwarring82/earth-twin/blob/4163cecbb1636642b85232df7ceb96576dffe9a6/src/solar.js) unchanged to `05/solar.js`.
+
+```sh
+python3 -B tools/friends.py /path/to/ldraw-prototype /tmp/brickside-omr /path/to/ldraw-prototype/models/modified/brickside
+python3 -B tools/parts.py /path/to/ldraw-prototype
+# With the game served at 127.0.0.1 on port 8125 and Playwright installed
+node tools/kit-previews.cjs 8125
+curl -fL https://s3.amazonaws.com/elevation-tiles-prod/skadi/N49/N49W123.hgt.gz -o /tmp/N49W123.hgt.gz
+curl -fL 'https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=49.3267&longitude=-122.9490&start_date=2026-07-14&end_date=2026-07-15&hourly=temperature_2m,precipitation,wind_speed_10m,cloud_cover,snowfall,weather_code&timezone=GMT&models=gem_hrdps_continental' -o /tmp/gem.json
+curl -fL 'https://api.openstreetmap.org/api/0.6/map?bbox=-122.951,49.320,-122.925,49.335' -o /tmp/cove.osm
+curl -fL 'https://api.openstreetmap.org/api/0.6/map?bbox=-122.941,49.311,-122.886,49.365' -o /tmp/arm.osm
+python3 tools/valley.py /tmp/N49W123.hgt.gz /tmp/gem.json /tmp/cove.osm /tmp/arm.osm
+```
+
+The OSM map endpoint reflects later edits. Retain the shipped shoreline for an exact replay of this edition. See [05/sources.txt](05/sources.txt) and [05/credits.txt](05/credits.txt) for attribution and limits.
 
 ## Audio release 04
 
-The new edition imports the saved 03 structured draft, plots and undo history once. Earlier milestones and their assets stay intact. The optional sandbox now opens 04 and still serves 03. See the [German recording notes](04/audio/README.md). Fixed cues use local files. Speech recognition and model-driven text remain independent of those clips.
+The 04 edition imports the saved 03 structured draft, plots and undo history once. Earlier milestones and their assets stay intact. The 04 audio files remain in their original location. See the [German recording notes](04/audio/README.md). Fixed cues use local files. Speech recognition and model-driven text remain independent of those clips.
 
-## Implementation
+## Original workshop implementation (03 and 04)
 
 - `town.js`, `props.js` and `buildings.js` separate roads, shops and furnishings from activities. X points east and Z south. Rigid models are merged with vertex colours. Shadows refresh on construction. Ground-level walking is bounded to 112 × 76 scene metres. Upper floors and playground equipment are decorative. The traffic model uses simple steering and conservative collision envelopes. There is no traffic AI.
 - `models.js` and `studio.js` provide original figures, preview and rides. The portrait represents the player in first person. Ride preferences persist, parked locations last one session.
-- `plans.js` narrows suggestions to the documented choices. `workshop.js` owns the explicit decision, bounded notes, scene animation and placement. `kits.js` defines six to eight layers per kit. New kits need corresponding schema, labels, parsing, footprint checks and tests.
+- `plans.js` narrows suggestions to the documented choices. `workshop.js` owns the explicit decision, bounded notes, scene animation and placement. `kits.js` defines the four original designs. Stage 05 places their individual meshes through the same construction controller as the numbered models. New kits need corresponding schema, labels, parsing, footprint checks and tests.
 - `voice.js` restricts browser speech to local services. The same file provides a microphone worklet for the Mac sandbox. The local Python service and frontend must target the same edition. Moving a build forward should include an explicit save migration and a review of the origin and server tests.
 - The model sees only the latest submitted idea, selected role, language and structured design. This gives follow-up colour, location and kit changes some context. It has no memory of earlier conversation. It cannot approve, post notes, modify the project or introduce arbitrary meshes.
 - The game has no route from private play into the public repository. If a family wants a new kit, discuss it with an adult and separately decide what to implement. Avoid publishing transcripts, audio or child identifiers.
@@ -28,4 +62,4 @@ The new edition imports the saved 03 structured draft, plots and undo history on
 
 1. Test with the chosen local model on a Mac. Check the status indicators, German accents, microphone permission denial, editing before submitting, short turns and behaviour offline. Model quality, recognition and latency remain unmeasured on Apple hardware.
 2. Try touch controls on a real phone and tablet. Check frame rate, heat, shadows, text size, browser controls and vehicle comfort. Desktop and touch emulation use Chromium and WebGL.
-3. Watch whether a first player can find the crew, change a draft, distinguish a new build from replacement and recover the old one. Ask which new building or interaction matters most. Retain the first four versions for comparison.
+3. Watch whether a first player can find the crew, change a draft, distinguish a new build from replacement and recover the old one. Ask which new building or interaction matters most. Retain the first five versions for comparison.

@@ -1,4 +1,5 @@
-// Run without another copy of Brickside on port 8765. No real microphone or model.
+// Give the simulated Mac its own port without touching a running local service.
+// Only the test server substitutes the origin in the browser's static modules.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { spawn } from 'node:child_process'
@@ -17,17 +18,23 @@ def transcribe(data,*_):
     assert len(server.decode_wav(data))>44
     return {'text':'Ein Haus in den Bäumen'}
 server.listen=transcribe
-with server.LocalServer(test_server.MODEL) as app:
-    print('ready',flush=True)
+send=server.Handler.send
+def test_send(self, code, content, mime, content_range=None):
+    if mime == server.MIME['.js']:
+        content=content.replace(b'http://127.0.0.1:8765', ('http://'+self.server.authority).encode())
+    return send(self, code, content, mime, content_range)
+server.Handler.send=test_send
+with server.LocalServer(test_server.MODEL, port=0) as app:
+    print('http://'+app.authority,flush=True)
     app.serve_forever()
 `
   const server = spawn('python3', ['-B', '-c', script], { stdio: ['ignore', 'pipe', 'inherit'] })
   t.after(() => server.kill())
-  const ok = await Promise.race([
+  const origin = await Promise.race([
     once(server.stdout, 'data').then(([b]) => b.toString().trim()),
     once(server, 'exit').then(() => false),
   ])
-  assert.equal(ok, 'ready', 'Start with port 8765 free')
+  assert.match(origin, /^http:\/\/127\.0\.0\.1:\d+$/)
   const browser = await chromium.launch({
     executablePath: process.env.CHROMIUM_PATH || undefined,
     args: [
@@ -49,8 +56,8 @@ with server.LocalServer(test_server.MODEL) as app:
   })
   const tap = async (n) => page.getByRole('button', { name: n, exact: true }).tap()
   const ready = () => page.waitForSelector('[data-ready]')
-  const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('brickside.04.town')))
-  await page.goto('http://127.0.0.1:8765/')
+  const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('brickside.05.town')))
+  await page.goto(origin)
   await ready()
   await tap('Bauteam')
   await page.getByText('KI auf diesem Mac · Mikro lokal').waitFor()
@@ -66,14 +73,14 @@ with server.LocalServer(test_server.MODEL) as app:
   await page.getByText('Welche Farbe gefällt dir?').waitFor()
   assert.ok(await page.evaluate(() => document.querySelector('audio').paused))
   assert.deepEqual(sent, ['/api/listen', '/api/plan'])
-  assert.deepEqual((await state()).plots, [null, null, null])
+  assert.deepEqual((await state()).plots, Array(12).fill(null))
   assert.ok(!JSON.stringify(await state()).includes('Bäumen'))
   await tap('Bauplan ansehen')
   await tap('Lila')
   await tap('Westplatz')
   await tap('Plan ändern')
   await tap('Bauplan ansehen')
-  assert.deepEqual((await state()).plots, [null, null, null])
+  assert.deepEqual((await state()).plots, Array(12).fill(null))
   await tap('Ja, so bauen!')
   assert.deepEqual((await state()).plots[0], { kind: 'treehouse', lot: 0, color: 'purple' })
   await page.reload()

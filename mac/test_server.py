@@ -49,9 +49,14 @@ class Planning(unittest.TestCase):
             with self.subTest(update=update), self.assertRaises(ValueError):
                 server.check_plan(dict(PLAN, **update))
 
+    def test_all_deep_cove_lots(self):
+        for lot in range(12):
+            answer = dict(ANSWER, lot=lot, kind="3315", color="original")
+            self.assertEqual(server.validate_answer(json.dumps(answer)), answer)
+
     def test_choice_and_text_validation(self):
         for update in ({"kind": "casino"}, {"color": "red"}, {"lot": True},
-                       {"lot": 1.0}, {"lot": []}, {"lot": -1}, {"lot": 3},
+                       {"lot": 1.0}, {"lot": []}, {"lot": -1}, {"lot": 12},
                        {"reply": None}, {"reply": "x" * 181}, {"reply": " "},
                        {"reply": "<b>hello</b>"}, {"reply": "foo.example"},
                        {"reply": "https://example.org"}, {"reply": "hi@example.org"},
@@ -175,8 +180,11 @@ class LocalHTTP(unittest.TestCase):
         return self.request("POST", path, json.dumps(data), **{**defaults, **headers})
 
     def test_static_only_allowed_files(self):
-        self.assertEqual(self.request(), (302, b"", "/04/"))
+        self.assertEqual(self.request(), (302, b"", "/05/"))
         with tempfile.TemporaryDirectory() as tmp, patch.object(server, "ROOT", Path(tmp).resolve()):
+            (server.ROOT / "05").mkdir()
+            (server.ROOT / "05/index.html").write_text("lake")
+            self.assertEqual(self.request(path="/05/")[:2], (200, b"lake"))
             (server.ROOT / "04").mkdir()
             (server.ROOT / "04/index.html").write_text("spoken")
             self.assertEqual(self.request(path="/04/")[:2], (200, b"spoken"))
