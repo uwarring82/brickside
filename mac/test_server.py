@@ -164,6 +164,7 @@ class LocalHTTP(unittest.TestCase):
             res = conn.getresponse()
             self.assertIsNone(res.getheader("Access-Control-Allow-Origin"))
             self.assertEqual(res.getheader("Cache-Control"), "no-store")
+            self.response_headers = res.headers
             return res.status, res.read(), res.getheader("Location")
         finally:
             conn.close()
@@ -174,8 +175,11 @@ class LocalHTTP(unittest.TestCase):
         return self.request("POST", path, json.dumps(data), **{**defaults, **headers})
 
     def test_static_only_allowed_files(self):
-        self.assertEqual(self.request(), (302, b"", "/03/"))
+        self.assertEqual(self.request(), (302, b"", "/04/"))
         with tempfile.TemporaryDirectory() as tmp, patch.object(server, "ROOT", Path(tmp).resolve()):
+            (server.ROOT / "04").mkdir()
+            (server.ROOT / "04/index.html").write_text("spoken")
+            self.assertEqual(self.request(path="/04/")[:2], (200, b"spoken"))
             (server.ROOT / "03").mkdir()
             (server.ROOT / "03/index.html").write_text("game")
             (server.ROOT / "03/leak.js").symlink_to(Path(__file__).resolve())
@@ -183,6 +187,48 @@ class LocalHTTP(unittest.TestCase):
             for path in ("/03/leak.js", "/03/../mac/server.py", "/03/%2e%2e/mac/server.py",
                          "/lib/", "/mac/server.py", "/.git/config", "/01/", "/03/.hidden.js"):
                 self.assertEqual(self.request(path=path)[0], 404)
+
+    def test_spoken_lines(self):
+        path = "/04/audio/mila-hallo.mp3"
+        with tempfile.TemporaryDirectory() as tmp, patch.object(server, "ROOT", Path(tmp).resolve()):
+            folder = server.ROOT / "04/audio"
+            folder.mkdir(parents=True)
+            data = b"0123456789"
+            (folder / "mila-hallo.mp3").write_bytes(data)
+            self.assertEqual(self.request(path=path)[:2], (200, data))
+            self.assertEqual(self.request("HEAD", path)[:2], (200, b""))
+            self.assertEqual(self.response_headers["Content-Length"], "10")
+            self.assertEqual(self.response_headers["Content-Type"], "audio/mpeg")
+            self.assertEqual(self.response_headers["Accept-Ranges"], "bytes")
+            self.assertEqual(self.request(path=path, Origin="https://other.invalid")[0], 403)
+            (folder / "leak.mp3").symlink_to(Path(__file__).resolve())
+            self.assertEqual(self.request(path="/04/audio/leak.mp3")[0], 404)
+            for outside in ("03/audio", "04", "lib"):
+                d = server.ROOT / outside
+                d.mkdir(parents=True, exist_ok=True)
+                (d / "bad.mp3").write_bytes(data)
+                self.assertEqual(self.request(path=f"/{outside}/bad.mp3")[0], 404)
+
+    def test_mp3_single_byte_ranges(self):
+        path = "/04/audio/bo-hallo.mp3"
+        with tempfile.TemporaryDirectory() as tmp, patch.object(server, "ROOT", Path(tmp).resolve()):
+            folder = server.ROOT / "04/audio"
+            folder.mkdir(parents=True)
+            data = b"0123456789"
+            (folder / "bo-hallo.mp3").write_bytes(data)
+            for query, first, last in (("0-1", 0, 1), ("5-", 5, 9), ("-3", 7, 9),
+                                       ("4-4", 4, 4), ("0-90", 0, 9), ("-90", 0, 9)):
+                with self.subTest(query=query):
+                    self.assertEqual(self.request(path=path, Range=f"bytes={query}")[:2],
+                                     (206, data[first:last + 1]))
+                    self.assertEqual(self.response_headers["Content-Type"], "audio/mpeg")
+                    self.assertEqual(self.response_headers["Content-Range"], f"bytes {first}-{last}/10")
+                    self.assertEqual(self.response_headers["Content-Length"], str(last - first + 1))
+                    self.assertEqual(self.response_headers["Accept-Ranges"], "bytes")
+            for query in ("10-", "3-1", "-0", "x", "-", "0-1,4-5", "9" * 100 + "-"):
+                with self.subTest(query=query):
+                    self.assertEqual(self.request(path=path, Range=f"bytes={query}")[:2], (416, b""))
+                    self.assertEqual(self.response_headers["Content-Range"], "bytes */10")
 
     def test_host_and_origin(self):
         self.assertEqual(self.request(Host="other.local")[0], 403)

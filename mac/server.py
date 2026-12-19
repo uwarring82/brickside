@@ -1,4 +1,4 @@
-"""Brickside 03 on one Mac. Only the local, explicitly selected engines are used."""
+"""Brickside 04 on one Mac. Only the local, explicitly selected engines are used."""
 
 import argparse
 import base64
@@ -17,12 +17,13 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 ROOT = Path(__file__).resolve().parents[1]
 HOST = "127.0.0.1"
 PORT = 8765
+HOME = "/04/"
 OLLAMA_PORT = 11434
 POST_LIMITS = {"/api/plan": 8192, "/api/listen": 641024}
 MIME = {".html": "text/html; charset=utf-8", ".css": "text/css",
         ".js": "text/javascript", ".mjs": "text/javascript", ".json": "application/json",
         ".woff2": "font/woff2", ".svg": "image/svg+xml", ".png": "image/png",
-        ".webp": "image/webp", ".jpg": "image/jpeg", ".txt": "text/plain"}
+        ".webp": "image/webp", ".jpg": "image/jpeg", ".txt": "text/plain", ".mp3": "audio/mpeg"}
 FIELDS = {
     "kind": ["ice", "stage", "garden", "treehouse", None],
     "color": ["pink", "teal", "gold", "purple", "blue", None],
@@ -244,14 +245,30 @@ def listen(data, cli, weights):
 
 
 def static_file(path):
-    if path == "/03/":
+    if path in (HOME, "/03/"):
         path += "index.html"
-    if not re.fullmatch(r"/(?:03|lib)/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-][A-Za-z0-9._-]*", path):
+    if not re.fullmatch(r"/(?:03|04|lib)/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-][A-Za-z0-9._-]*", path):
         return None
     file = ROOT / path[1:]
+    if file.suffix == ".mp3" and file.parent != ROOT / "04/audio":
+        return None
     if file.suffix not in MIME or file.resolve() != file or not file.is_file():
         return None
     return file
+
+
+def byte_range(header, size):
+    """A single inclusive byte interval, including open ends and suffix requests."""
+    match = re.fullmatch(r"bytes=([0-9]{0,20})-([0-9]{0,20})", header.strip(), re.IGNORECASE)
+    if not match or not any(match.groups()) or not size:
+        return None
+    first, last = match.groups()
+    if first:
+        start = int(first)
+        end = min(int(last), size - 1) if last else size - 1
+    else:
+        start, end = max(0, size - int(last)), size - 1
+    return (start, end) if start <= end else None
 
 
 class LocalServer(ThreadingHTTPServer):
@@ -278,10 +295,26 @@ class Handler(BaseHTTPRequestHandler):
         self.close_connection = True
         self.json(code, {"error": "request rejected"})
 
-    def send(self, code, content, mime):
+    def send_clip(self, content):
+        mime = MIME[".mp3"]
+        ranges = self.headers.get_all("Range", [])
+        if self.command == "HEAD" or not ranges or "If-Range" in self.headers:
+            return self.send(200, content, mime)
+        size = len(content)
+        span = byte_range(ranges[0], size) if len(ranges) == 1 else None
+        if span is None:
+            return self.send(416, b"", mime, f"bytes */{size}")
+        start, end = span
+        return self.send(206, content[start:end + 1], mime, f"bytes {start}-{end}/{size}")
+
+    def send(self, code, content, mime, content_range=None):
         self.send_response(code)
         if code == 302:
-            self.send_header("Location", "/03/")
+            self.send_header("Location", HOME)
+        if mime == MIME[".mp3"]:
+            self.send_header("Accept-Ranges", "bytes")
+        if content_range:
+            self.send_header("Content-Range", content_range)
         self.send_header("Content-Type", mime)
         self.send_header("Content-Length", str(len(content)))
         self.send_header("Cache-Control", "no-store")
@@ -289,7 +322,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header("Cross-Origin-Resource-Policy", "same-origin")
         self.send_header("Content-Security-Policy",
-                         "default-src 'self'; connect-src 'self'; img-src 'self' data: blob:; "
+                         "default-src 'self'; connect-src 'self'; media-src 'self'; img-src 'self' data: blob:; "
                          "style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; "
                          "frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'")
         self.end_headers()
@@ -319,6 +352,8 @@ class Handler(BaseHTTPRequestHandler):
                                    "voice": voice_ready(self.server.cli, self.server.weights)})
         try:
             file = static_file(path)
+            if file and file.suffix == ".mp3":
+                return self.send_clip(file.read_bytes())
             if file:
                 return self.send(200, file.read_bytes(), MIME[file.suffix])
         except (OSError, RuntimeError):
@@ -371,7 +406,7 @@ def main():
     if weights and not voice_ready(shutil.which("whisper-cli"), weights):
         parser.error("Check the local model file and whisper-cli in PATH, or omit --whisper-model.")
     with LocalServer(args.model, weights) as server:
-        print(f"Brickside   http://{server.authority}/03/   Ctrl+C to stop", flush=True)
+        print(f"Brickside   http://{server.authority}{HOME}   Ctrl+C to stop", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:

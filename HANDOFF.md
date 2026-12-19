@@ -8,7 +8,12 @@ The public site follows the root of `main` through GitHub Pages. Each numbered d
 | --- | --- | --- |
 | 01 | Walk, touch, shops, home, park and pond | [b2b1db8](https://github.com/uwarring82/brickside/commit/b2b1db8b5eb96f08c934aa609b997f66e1eb6ec1) |
 | 02 | Avatar editor, local preferences and three vehicles | [89f9807](https://github.com/uwarring82/brickside/commit/89f9807cdce80a7e597c99c7d7403a07cd91f747) |
-| 03 | Talk, design, review, approve, build and undo | [03/](03/) and [mac/](mac/) |
+| 03 | Talk, design, review, approve, build and undo | [03/](03/) |
+| 04 | German speech, replay and mute. Default for Pages and the Mac edition | [04/](04/) and [mac/](mac/) |
+
+## Audio release 04
+
+The new edition imports the saved 03 structured draft, plots and undo history once. Earlier milestones and their assets stay intact. The optional sandbox now opens 04 and still serves 03. See the [German recording notes](04/audio/README.md). Fixed cues use local files. Speech recognition and model-driven text remain independent of those clips.
 
 ## Implementation
 
@@ -23,4 +28,4 @@ The public site follows the root of `main` through GitHub Pages. Each numbered d
 
 1. Test with the chosen local model on a Mac. Check the status indicators, German accents, microphone permission denial, editing before submitting, short turns and behaviour offline. Model quality, recognition and latency remain unmeasured on Apple hardware.
 2. Try touch controls on a real phone and tablet. Check frame rate, heat, shadows, text size, browser controls and vehicle comfort. Desktop and touch emulation use Chromium and WebGL.
-3. Watch whether a first player can find the crew, change a draft, distinguish a new build from replacement and recover the old one. Ask which new building or interaction matters most. Retain the first three versions for comparison.
+3. Watch whether a first player can find the crew, change a draft, distinguish a new build from replacement and recover the old one. Ask which new building or interaction matters most. Retain the first four versions for comparison.
