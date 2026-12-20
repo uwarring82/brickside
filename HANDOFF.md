@@ -13,6 +13,13 @@ The public site follows the root of `main` through GitHub Pages. Each numbered d
 | 05 | LDraw figures, vehicles, eight Friends landmarks, twelve building lots, Deep Cove terrain, weather and local clock. Default for the Mac edition | [05/](05/) |
 | 06 | Hand building, swing, slide, forest and kayak | [06/](06/) |
 | 07 | Christmas Eve deliveries, traffic, pony ride and three more OMR scenes | [07/](07/) |
+| 08 | Snow tracks, winter clothes, six rides and 24 numbered models | [08/](08/) |
+
+## 08 · Snow trails
+
+- The new town, outfit and ride preferences read earlier saves on first use and write separate keys. Weather and delivery progress start fresh. The numbered displays omit named doll assemblies. Traffic and players use the vehicle subassemblies without the trailer or scenery.
+- Rebuild from a copy of 07 with the pinned library and 13 MPDs listed in [trails-credits.txt](08/trails-credits.txt). Run `python tools/holiday.py CACHE 08` and `node tools/kit-previews.cjs 8125 08` as below. The additional non-driving scenes load on demand.
+- Run `node --test tests/trails.mjs` and `node --test --test-name-pattern="08 ·" tests/play.mjs`. Set CHROMIUM_PATH for a non-default Chromium. Impressions are shaded, fading surface marks sampled from street rectangles. They do not deform terrain or change grip.
 
 ## 07 · Christmas in Deep Cove
 

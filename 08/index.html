@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#72cffa" />
+  <title>Brickside 08 · Christmas in Deep Cove</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    { "imports": { "three": "../lib/three-r160.js" } }
+  </script>
+  <body>
+    <canvas id="world" aria-label="Brickside 3D"></canvas>
+    <header>
+      <button id="brand">
+        <svg viewBox="0 0 42 42" class="brick">
+          <path fill="#f34167" d="M3 15v20l17 6 19-9V14Z" />
+          <path fill="#ce2456" d="m20 23 19-9v18l-19 9Z" />
+          <path fill="#ff7991" d="m3 15 18-8 18 7-19 9Z" />
+          <g fill="#e52b58" stroke="#ff9da7" stroke-width="2.7">
+            <path d="M12 9v5m8-9v5m1 3v5m8-9v5" stroke-width="8" stroke="#ec375b" />
+            <path d="M10 9h4m4-4h4m-3 8h4m4-4h4" stroke-linecap="round" />
+          </g></svg
+        ><span>Brickside<small id="location"></small></span>
+      </button>
+      <nav id="nav"></nav>
+    </header>
+    <div id="conditions"><button id="weather"></button></div>
+    <div id="construction"></div>
+    <div id="pad" aria-label="Joystick"><i></i><b></b></div>
+    <div id="notice" role="status">Brickside …</div>
+    <div id="actions"></div>
+    <dialog id="panel">
+      <div class="top">
+        <h1></h1>
+        <button id="close" aria-label="Schließen">×</button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <script type="module">
+      import('./main.js').catch((e) => {
+        console.error(e)
+        document.querySelector('#notice').textContent =
+          '3D konnte nicht starten. Bitte WebGL aktivieren und neu laden. / Enable WebGL and reload.'
+      })
+    </script>
+  </body>
+</html>

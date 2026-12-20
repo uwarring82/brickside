@@ -20,7 +20,7 @@ const mime = {
 const server = createServer(async (req, res) => {
   // Serve just the static game files, even when invoked from outside the repo.
   const path = req.url.replace(/\/$/, '/index.html')
-  const match = /^\/(?:01|02|03|04\/audio|05|06|07|lib)\/[\w.-]+\.(html|js|css|woff2|json|mp3|png)$/.exec(
+  const match = /^\/(?:01|02|03|04\/audio|05|06|07|08|lib)\/[\w.-]+\.(html|js|css|woff2|json|mp3|png)$/.exec(
     path,
   )
   if (match) {
@@ -813,4 +813,145 @@ test('07 · verify routes, traffic stopping and resumed travel, pony, walkers an
     JSON.stringify(result),
   )
   assert.ok(result.rider > 2 && result.walk > 10 && result.ball > 1)
+})
+test('08 · mobile Christmas route, pony ride, celebration, restore and actual Friends workshop', async (t) => {
+  const page = await browser.newPage({
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    isMobile: true,
+    reducedMotion: 'reduce',
+  })
+  t.after(() => page.close())
+  page.setDefaultTimeout(75000)
+  const errors = []
+  page.on('pageerror', (e) => errors.push(e.message))
+  page.on('console', (m) => {
+    if (m.type() === 'error') errors.push(m.text())
+  })
+  page.on('request', (r) => {
+    if (!r.url().startsWith(origin + '/')) errors.push(r.url())
+  })
+  const tap = (name) => page.getByRole('button', { name, exact: true }).tap()
+  const ready = () => page.waitForSelector('[data-ready]')
+  await page.addInitScript(() => {
+    localStorage['brickside.07.town'] = JSON.stringify({
+      plots: [{ lot: 0, kind: 'manual', color: 'teal', bricks: [[0, 1, 1, 0, 3]] }],
+    })
+  })
+  await page.goto(origin + '/08/')
+  await ready()
+  assert.equal(await page.locator('#weather').getAttribute('data-mode'), 'christmas')
+  for (const action of [
+    'Geschenke holen',
+    'City Park Café →',
+    'Kakao bringen',
+    'Kajaksteg →',
+    'Paket abgeben',
+    'Ponyhof am Zedernweg →',
+    'Äpfel bringen',
+    'Ausreiten',
+    'Absteigen',
+    'Weihnachtsbaum →',
+    'Stern anzünden',
+  ])
+    await tap(action)
+  await page.reload()
+  await ready()
+  await page.getByRole('button', { name: 'Noch eine Runde' }).waitFor()
+  const town = () => page.evaluate(() => JSON.parse(localStorage['brickside.08.town']))
+  assert.equal((await town()).plots[0].kind, 'manual')
+  await tap('Bauteam')
+  await tap('LEGO Friends')
+  await page.waitForFunction(
+    () =>
+      document.querySelectorAll('.kits img').length === 22 &&
+      [...document.querySelectorAll('.kits img')].every((m) => m.naturalWidth),
+  )
+  await tap('Weihnachten')
+  await tap('Weihnachtszug 40138')
+  await tap('Bauplan ansehen')
+  await page.getByText('227 Teile · Stein für Stein').waitFor()
+  assert.equal((await town()).plots[1], null)
+  await tap('Ja, so bauen!')
+  await tap('Pause')
+  assert.equal((await town()).plots[1].kind, '40138')
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage['brickside.07.town']).plots.length), 1)
+  assert.deepEqual(errors, [])
+})
+
+test('08 · snow under traffic, steering wheels, walkers, children and pony', async (t) => {
+  const page = await browser.newPage()
+  t.after(() => page.close())
+  await page.route('**/08/fixture.html', (route) =>
+    route.fulfill({
+      contentType: 'text/html',
+      body: '<script type="importmap">{"imports":{"three":"../lib/three-r160.js"}}</script><body></body>',
+    }),
+  )
+  await page.goto(origin + '/08/fixture.html')
+  const result = await page.evaluate(async () => {
+    const T = await import('three')
+    const { footprints } = await import('./snow.js')
+    const { neighbourhood } = await import('./life.js')
+    const { vehicle, rider, doll } = await import('./models.js')
+    const { drive } = await import('./driving.js')
+    const scene = new T.Scene()
+    const life = neighbourhood(scene)
+    const prints = footprints(
+      scene,
+      { userData: { surfaces: [{ x: 0, z: 0, w: 50, d: 50, top: 0 }] } },
+      () => false,
+    )
+    const count = () => scene.children.map((m) => m.count).slice(-3)
+    for (let i = 0; i < 60; i++) {
+      life.update(0.05, { x: 0, z: 0 }, null, false)
+      prints.update(0.05, true)
+      prints.observe(life, null, [])
+    }
+    const town = count()
+    prints.update(0.05, false)
+    const clear = count()
+    const empty = { traffic: [], kids: [], walkers: [], stable: life.stable }
+    const paths = []
+    for (const type of ['pickup', 'roadster', 'atv', 'car', 'bike', 'scooter']) {
+      const m = vehicle(type)
+      const g = m.userData.gear
+      const driver = rider({}, type)
+      m.add(driver)
+      const pose = { x: 0, z: 0, yaw: 0 }
+      prints.update(0, true)
+      prints.observe(empty, m, [])
+      for (let i = 0; i < 20; i++) {
+        drive(g, pose, 0.05, 1, 0.6, () => true)
+        m.position.set(pose.x, 0, pose.z)
+        m.rotation.y = pose.yaw
+        m.userData.updateWheels(driver)
+        prints.observe(empty, m, [])
+      }
+      const n = count()[1]
+      m.position.x += 20
+      prints.observe(empty, m, [])
+      // Measure clearance upright. Bicycles lean into the turn.
+      g.speed = g.steering = 0
+      for (const w of g.wheels) w.steer = w.roll = 0
+      m.userData.updateWheels(driver)
+      paths.push([n, count()[1], new T.Box3().setFromObject(m, true).min.y])
+      prints.update(0, false)
+    }
+    const player = { x: 0, z: 0 }
+    prints.update(0, true)
+    prints.step(player, 1.2, 0)
+    const feet = count()[0]
+    for (let i = 0; i < 7; i++)
+      doll({ style: i, face: i % 4, top: i % 3, hat: ['knit', 'elf', 'ears', null][i % 4] })
+    return { town, clear, paths, feet }
+  })
+  assert.ok(result.town.every((n) => n > 0))
+  assert.deepEqual(result.clear, [0, 0, 0])
+  assert.equal(result.feet, 2)
+  for (const [n, teleport, y] of result.paths) {
+    assert.ok(n > 6)
+    assert.equal(n, teleport)
+    assert.ok(Math.abs(y) < 0.012, String(y))
+  }
 })

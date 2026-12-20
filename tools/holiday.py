@@ -1,4 +1,7 @@
-"""Rebuild 07 from the 06 exports and locally cached OMR files.
+"""For 08 run python tools/holiday.py CACHE 08 with the MPDs named by set number
+and ldraw.zip as pinned in 08/trails-credits.txt. Start with a copy of 07.
+
+Rebuild 07 from the 06 exports and locally cached OMR files.
 Run python tools/holiday.py CACHE with ldraw.zip (LDraw complete.zip),
 3316.mpd, 3188.mpd and 3063.mpd. See 07/winter-credits.txt for the source URLs and digests.
 """
@@ -29,8 +32,99 @@ inputs = {
         "d8845cd5444d7f87ef2e7404b5d21a49e6348a82260f9b2b0c148106d8282093",
     ),
 }
+stage8 = sys.argv[2:] == ["08"]
+if stage8:
+    inputs = {
+        "3183": (
+            1312,
+            1626,
+            {"stephanie"},
+            "37984ab50422e42fbc7d45dd62fb576966f0a1dc61e8b4fea792472c2f5a1cf7",
+        ),
+        "3186": (
+            1314,
+            1628,
+            {"emma"},
+            "9134c5ab57b945b87975df9c6e3a8afd0a3cd7b9745f8ae9f9455ad85979da82",
+        ),
+        "3187": (
+            1315,
+            1629,
+            {"emma", "sarah"},
+            "4e40738aab2a07cadb4545e3d6c5223719dfb81df6507cff50aa41f07a01dc0b",
+        ),
+        "3933": (
+            1320,
+            1634,
+            {"olivia"},
+            "b81ae8f6afa06bf2a07741163276dfafbba1375e043e086cde21ef86f88c5424",
+        ),
+        "3934": (
+            1321,
+            1635,
+            {"mia"},
+            "d5ef46fc830fdd68ac080bc7b5f499150603aa16e245f1a535f341a83865cf61",
+        ),
+        "3935": (
+            1322,
+            1636,
+            {"stephanie"},
+            "a12ece1e7d446f9e7b7496fde871d34cce53a2370655ae8195160dac2ad6a768",
+        ),
+        "3936": (
+            1323,
+            1637,
+            {"emma"},
+            "08fefab467134778087c403bd600c87556e3c4c3fb5a9122a10e298d81fc20d3",
+        ),
+        "3937": (
+            1324,
+            1638,
+            {"olivia"},
+            "455dbd99475a945f135f0db2b0256e323d60034dccd722e4ee10d9db525482d1",
+        ),
+        "3938": (
+            1325,
+            1639,
+            {"andrea"},
+            "d581344968a63584f4b9f3f24a0d6ab61897f36113c0ae8842a54b5a57b3545c",
+        ),
+        "3939": (
+            1326,
+            1640,
+            {"mia"},
+            "d8b98cec2d3643cedb34cc36692dd5804c645e361466ec33e31fdbd3709ed5d8",
+        ),
+        "3942": (
+            1327,
+            1641,
+            {"mia"},
+            "f515b24a8b3a8ab1b67422231124203cc2ec825cb9d0df167d7e023d1394b541",
+        ),
+        "40138": (
+            62,
+            68,
+            set(),
+            "d17f9e9b537902d3dff05275fb1061decece94212dbed16bca62b412f5b60ad7",
+        ),
+        "561412": (
+            1472,
+            1848,
+            set(),
+            "8c3a06b8ccb6a15f9ed0f80f4ae21ceda0e80fcefbf8d32f3d2688833ce1142d",
+        ),
+    }
+vehicles = {"3183": "Vehicle", "3186": "Pickup Truck", "3935": "ATV"} if stage8 else {}
+rides = {}
+wardrobe = (
+    {"92255", "92256", "15673", "15677", "92198p15", "92241p0d", "92241p0c"}
+    if stage8
+    else set()
+)
 root = Path(__file__).resolve().parents[1]
 src, out = root / "06", root / "07"
+if stage8:
+    src, out = root / "07", root / "08"
 folder = Path(sys.argv[1])
 archive = folder / "ldraw.zip"
 library_hash = "5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241"
@@ -158,6 +252,17 @@ for num, (page, asset, omit, digest) in inputs.items():
                     raise ValueError(key)
                 embedded[key] = [s.replace(num + " - ", "") for s in v]
     rows = list(expand(first, sections, np.zeros(3), np.eye(3), 16, omit))
+    if num in vehicles:
+        rides[num] = list(
+            expand(
+                (num + " - " + vehicles[num] + ".ldr").lower(),
+                sections,
+                np.zeros(3),
+                np.eye(3),
+                16,
+                omit,
+            )
+        )
     print(num, len(rows))
     needed.update(row[0] for row in rows if row[0] not in known)
     catalog["kits"][num] = dict(
@@ -165,8 +270,12 @@ for num, (page, asset, omit, digest) in inputs.items():
         mpd=f"https://library.ldraw.org/media/omr_models/{asset}/{num}-1.mpd",
         sha256=digest,
         placements=rows,
-        groups=sorted({known.get(r[0], "winter") for r in rows} - {""}),
+        groups=sorted(
+            {known.get(r[0], "trails" if stage8 else "winter") for r in rows} - {""}
+        ),
     )
+if stage8:
+    needed.update(wardrobe - set(known))
 print("New parts", len(needed))
 meshes = {p: pack(p) for p in sorted(needed)}
 palette = zipdata.read(files["ldconfig.ldr"]).decode("utf-8-sig").splitlines()
@@ -190,11 +299,27 @@ for s in palette:
 assert not (codes - {16} - set(map(int, catalog["materials"]))), (
     codes - {16} - set(map(int, catalog["materials"]))
 )
-write("kit-winter.json", meshes)
+if stage8:
+    fast = wardrobe | {r[0] for rows in rides.values() for r in rows}
+    parts = {p: meshes.pop(p) for p in sorted(fast) if p in meshes}
+    for num in inputs:
+        entry = catalog["kits"][num]
+        entry["groups"] = sorted(
+            {
+                known.get(r[0], "fleet" if r[0] in parts else "trails")
+                for r in entry["placements"]
+            }
+            - {""}
+        )
+    write("kit-fleet.json", parts)
+    write("fleet.json", rides)
+    write("kit-trails.json", meshes)
+else:
+    write("kit-winter.json", meshes)
 write("kits.json", catalog)
-with (out / "winter-credits.txt").open("w") as f:
+with (out / ("trails-credits.txt" if stage8 else "winter-credits.txt")).open("w") as f:
     print(
-        "Brickside 07 · Additional LDraw credits. See also credits.txt for shared geometry.",
+        f"Brickside {out.name} · Additional LDraw credits. See also credits.txt for shared geometry.",
         file=f,
     )
     print(

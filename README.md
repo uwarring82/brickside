@@ -4,6 +4,16 @@
 
 Walk around a fictional brick town on the shore of **Deep Cove, North Vancouver**, overlooking Indian Arm. Find Bo and Mila on the waterfront, follow the pier to see the sailboats, or cross the street for the café. German opens by default. Tap **? → English** to switch.
 
+## 08 · Spuren im Schnee / Snow trails
+
+[**08 spielen / Play 08**](08/) · [07](07/)
+
+- **Mein Look / My look** lets you combine seven hairstyles, four faces, three top patterns, a striped scarf, a beanie, an elf hat or earmuffs. Riding and building helmets stay in place.
+- **Garage** adds the roadster from 3183, the pickup from 3186 and the quad from 3935. In snow, follow the tracks around the bends, look for the children’s smaller footprints and find the pony by its hoofprints. Fresh snow covers old tracks in about half a minute.
+- **Bauteam / Building team → LEGO Friends** now offers 22 models. The additions are 3183, 3186, 3187, 3933–3939 and 3942. **Weihnachten / Christmas** adds the Christmas Train 40138 and Christmas Tree 561412 as buildable displays. Choose a lot, review the plan and approve the build.
+
+[Additional LDraw models, modifications and licences](08/trails-credits.txt) · [Winter credits](08/winter-credits.txt) · [Shared credits](08/credits.txt)
+
 ## 07 · Heiligabend in Deep Cove / Christmas Eve in Deep Cove
 
 [**07 spielen / Play 07**](07/) · [06](06/)
@@ -84,6 +94,7 @@ Die [LDraw-Modelle](05/sources.txt) enthalten die Szenerie der jeweiligen Sets. 
 
 | Stage | What to try |
 | --- | --- |
+| [08 · Snow trails](08/) | Dress for winter, drive three new vehicles and build 13 more models. |
 | [07 · Christmas Eve](07/) | Deliver gifts, light the tree, ride a pony and build three more Friends sets. |
 | [06 · Out on the water](06/) | Swing, slide, build by hand, paddle the inlet and follow Cedar Drive into the forest. |
 | [05 · Deep Cove](05/) | Visit eight LEGO Friends sets, follow the road to the riding camp and build on twelve plots. Change the weather or try the hourly forecast replay. |
