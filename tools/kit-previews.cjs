@@ -5,13 +5,14 @@ const { writeFile } = require('node:fs/promises')
 const { join } = require('node:path')
 async function run() {
   const port = Number(process.argv[2] || 8125)
+  const version = process.argv[3] === '07' ? '07' : '05'
   const browser = await chromium.launch({
     executablePath: process.env.CHROMIUM_PATH || undefined,
     args: ['--enable-unsafe-swiftshader'],
   })
   try {
     const page = await browser.newPage()
-    const base = 'http://127.0.0.1:' + port + '/05/'
+    const base = 'http://127.0.0.1:' + port + '/' + version + '/'
     await page.route(base + 'render.html', (route) =>
       route.fulfill({
         contentType: 'text/html',
@@ -32,6 +33,7 @@ async function run() {
       scene.add(sun, new T.HemisphereLight(0xfffaff, 0xffeee6, 1.8))
       const results = {}
       for (const id of friends) {
+        if (location.pathname.startsWith('/07/') && !['3316', '3188', '3063'].includes(id)) continue
         await prepare(id)
         const { model } = assembly(id)
         scene.add(model)
@@ -67,7 +69,7 @@ async function run() {
     })
     for (const [id, png] of Object.entries(images)) {
       if (!/^\d{4,5}$/.test(id)) throw Error('Invalid set number')
-      await writeFile(join(__dirname, '../05', 'kit-' + id + '.png'), Buffer.from(png, 'base64'))
+      await writeFile(join(__dirname, '..', version, 'kit-' + id + '.png'), Buffer.from(png, 'base64'))
     }
   } finally {
     await browser.close()

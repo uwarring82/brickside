@@ -2,7 +2,25 @@
 
 [**Play Brickside**](https://uwarring82.github.io/brickside/) · [Lokale Bauwerkstatt für den Mac / Mac setup](mac/README.md) · [Development notes](HANDOFF.md)
 
-Walk around a fictional brick town on the shore of **Deep Cove, North Vancouver**, overlooking Indian Arm. Start beside Bo and Mila, follow the pier to see the sailboats, or cross the street for the café. German opens by default. Tap **? → English** to switch.
+Walk around a fictional brick town on the shore of **Deep Cove, North Vancouver**, overlooking Indian Arm. Find Bo and Mila on the waterfront, follow the pier to see the sailboats, or cross the street for the café. German opens by default. Tap **? → English** to switch.
+
+## 07 · Heiligabend in Deep Cove / Christmas Eve in Deep Cove
+
+[**07 spielen / Play 07**](07/) · [06](06/)
+
+Tippe am Weihnachtsbaum auf **Geschenke holen**. Bringe Kakao ins Café, ein Paket zum Kajaksteg und Äpfel zu den Ponys am Zedernweg. Gehe selbst oder tippe auf den Pfeil zum nächsten Ziel. Am Ziel übergibst du das Geschenk. Zurück am Baum kannst du den Stern anzünden. **Ausreiten** startet die geführte Waldtour. Stick nach vorne zum Traben, zurück zum Anhalten.
+
+Choose **Collect gifts** at the tree. Visit the café, kayak dock and ponies, then return to light the star. Walk, drive or use the destination arrow. At Cedar Drive choose **Ride pony**. The pony follows a forest loop. Push forward to trot, pull back to stop, and dismount to return. Watch for passing cars, cyclists, scooters, residents carrying parcels and children playing ball.
+
+**Bauteam → LEGO Friends / Builders → LEGO Friends** now offers eleven sets. Three additions from the [LDraw Official Model Repository](https://library.ldraw.org/omr) use the original scenery and animals. Brickside keeps its own cast. The counts below are placements after adaptation.
+
+| Set | LDraw author | Placements |
+| --- | --- | ---: |
+| [3316 · Friends Advent Calendar 2012](https://library.ldraw.org/omr/sets/1318) | Takeshi Takahashi | 193 |
+| [3188 · Heartlake Vet](https://library.ldraw.org/omr/sets/1316) | Takeshi Takahashi | 373 |
+| [3063 · Heartlake Flying Club](https://library.ldraw.org/omr/sets/93) | Philippe Hurbain | 188 |
+
+[Model, part and licence details](07/winter-credits.txt) · [Shared credits](07/credits.txt)
 
 ## 06 · Vom Spielplatz in die Bucht / From the playground to the cove
 
@@ -66,6 +84,7 @@ Die [LDraw-Modelle](05/sources.txt) enthalten die Szenerie der jeweiligen Sets. 
 
 | Stage | What to try |
 | --- | --- |
+| [07 · Christmas Eve](07/) | Deliver gifts, light the tree, ride a pony and build three more Friends sets. |
 | [06 · Out on the water](06/) | Swing, slide, build by hand, paddle the inlet and follow Cedar Drive into the forest. |
 | [05 · Deep Cove](05/) | Visit eight LEGO Friends sets, follow the road to the riding camp and build on twelve plots. Change the weather or try the hourly forecast replay. |
 | [04 · German voices](https://uwarring82.github.io/brickside/04/) | Hear Bo and Mila discuss the kit, the plan, approval, construction and undo. Mute or repeat a line. |
@@ -77,7 +96,7 @@ Use the left joystick to move and turn. Drag anywhere on the scene to look aroun
 
 ## What the crew can do
 
-The workshop recognises eight numbered LEGO Friends builds in their archive colours and four custom kits in five colours. All twelve kits fit any of the twelve plots. The eight permanent Friends scenes are separate. A fresh game starts with all twelve plots open. Existing builds at West Square, East Square and the park keep their original plot numbers. Choose **Builders → LEGO Friends** to preview a set, then approve it. Use **Pause → One brick** to place a single part, or change the speed of automatic construction. **Treehouse, ice cream shop, music stage and flower garden** are visible constructions. They are scenery with solid footprints. Suggestions beyond these kits can stay in the notebook for the session.
+In 05 the workshop recognises eight numbered LEGO Friends builds in their archive colours and four custom kits in five colours. All twelve kits fit any of the twelve plots. The eight permanent Friends scenes are separate. A fresh game starts with all twelve plots open. Existing builds at West Square, East Square and the park keep their original plot numbers. Choose **Builders → LEGO Friends** to preview a set, then approve it. Use **Pause → One brick** to place a single part, or change the speed of automatic construction. **Treehouse, ice cream shop, music stage and flower garden** are visible constructions. They are scenery with solid footprints. Suggestions beyond these kits can stay in the notebook for the session.
 
 In 04 and 05, Bo and Mila use 18 prerecorded German lines with Speechify's Henrik and Runa voices. Playback begins when you interact with the crew. The recordings and captions ship with the game. Your words, microphone input and AI responses never go to Speechify. English read-aloud, freely generated responses and fallback speech use available local system voices. [Audio production and checks](04/audio/README.md)
 

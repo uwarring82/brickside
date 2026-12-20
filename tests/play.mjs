@@ -20,7 +20,9 @@ const mime = {
 const server = createServer(async (req, res) => {
   // Serve just the static game files, even when invoked from outside the repo.
   const path = req.url.replace(/\/$/, '/index.html')
-  const match = /^\/(?:01|02|03|04\/audio|05|06|lib)\/[\w.-]+\.(html|js|css|woff2|json|mp3|png)$/.exec(path)
+  const match = /^\/(?:01|02|03|04\/audio|05|06|07|lib)\/[\w.-]+\.(html|js|css|woff2|json|mp3|png)$/.exec(
+    path,
+  )
   if (match) {
     try {
       const file = await readFile(new URL('..' + path, import.meta.url))
@@ -679,4 +681,136 @@ test('06 · complete slide, swing damping, steering, return, hull motion, snow p
   assert.equal(result.count, 2)
   assert.equal(result.clear, 0)
   for (const [w, h, d] of result.bounds) assert.ok(w <= 8 && d <= 6 && h > 3, JSON.stringify(result.bounds))
+})
+
+test('07 · mobile Christmas route, pony ride, celebration, restore and actual Friends workshop', async (t) => {
+  const page = await browser.newPage({
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    isMobile: true,
+    reducedMotion: 'reduce',
+  })
+  t.after(() => page.close())
+  page.setDefaultTimeout(75000)
+  const errors = []
+  page.on('pageerror', (e) => errors.push(e.message))
+  page.on('console', (m) => {
+    if (m.type() === 'error') errors.push(m.text())
+  })
+  page.on('request', (r) => {
+    if (!r.url().startsWith(origin + '/')) errors.push(r.url())
+  })
+  const tap = (name) => page.getByRole('button', { name, exact: true }).tap()
+  const ready = () => page.waitForSelector('[data-ready]')
+  await page.addInitScript(() => {
+    localStorage['brickside.06.town'] = JSON.stringify({
+      plots: [{ lot: 0, kind: 'manual', color: 'teal', bricks: [[0, 1, 1, 0, 3]] }],
+    })
+  })
+  await page.goto(origin + '/07/')
+  await ready()
+  assert.equal(await page.locator('#weather').getAttribute('data-mode'), 'christmas')
+  for (const action of [
+    'Geschenke holen',
+    'City Park Café →',
+    'Kakao bringen',
+    'Kajaksteg →',
+    'Paket abgeben',
+    'Ponyhof am Zedernweg →',
+    'Äpfel bringen',
+    'Ausreiten',
+    'Absteigen',
+    'Weihnachtsbaum →',
+    'Stern anzünden',
+  ])
+    await tap(action)
+  await page.reload()
+  await ready()
+  await page.getByRole('button', { name: 'Noch eine Runde' }).waitFor()
+  const town = () => page.evaluate(() => JSON.parse(localStorage['brickside.07.town']))
+  assert.equal((await town()).plots[0].kind, 'manual')
+  await tap('Bauteam')
+  await tap('LEGO Friends')
+  await page.waitForFunction(
+    () =>
+      document.querySelectorAll('.kits img').length === 11 &&
+      [...document.querySelectorAll('.kits img')].every((m) => m.naturalWidth),
+  )
+  await tap('Adventskalender 2012 3316')
+  await tap('Bauplan ansehen')
+  await page.getByText('193 Teile · Stein für Stein').waitFor()
+  assert.equal((await town()).plots[1], null)
+  await tap('Ja, so bauen!')
+  await tap('Pause')
+  assert.equal((await town()).plots[1].kind, '3316')
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage['brickside.06.town']).plots.length), 1)
+  assert.deepEqual(errors, [])
+})
+
+test('07 · verify routes, traffic stopping and resumed travel, pony, walkers and all three kit bounds', async (t) => {
+  const page = await browser.newPage()
+  t.after(() => page.close())
+  await page.route('**/07/fixture.html', (route) =>
+    route.fulfill({
+      contentType: 'text/html',
+      body: '<script type="importmap">{"imports":{"three":"../lib/three-r160.js"}}</script><body></body>',
+    }),
+  )
+  await page.goto(origin + '/07/fixture.html')
+  const result = await page.evaluate(async () => {
+    const T = await import('three')
+    const { assembly, prepare } = await import('./assembly.js')
+    const { neighbourhood } = await import('./life.js')
+    const sets = []
+    for (const id of ['3316', '3063', '3188']) {
+      await prepare(id)
+      const { model, total } = assembly(id)
+      // InstancedMesh bounding boxes rotate the axis-aligned part boxes.
+      // Check occupied space using actual transformed vertices instead.
+      const bounds = new T.Box3(),
+        m = new T.Matrix4(),
+        p = new T.Vector3()
+      for (const batch of model.children) {
+        const attr = batch.geometry.attributes.position
+        for (let i = 0; i < batch.count; i++) {
+          batch.getMatrixAt(i, m)
+          for (let j = 0; j < attr.count; j++)
+            bounds.expandByPoint(p.fromBufferAttribute(attr, j).applyMatrix4(m))
+        }
+      }
+      sets.push([total, ...bounds.getSize(new T.Vector3()).toArray()])
+    }
+    const life = neighbourhood(new T.Scene())
+    const car = life.traffic[0],
+      start = car.d
+    const stop = car.lane.point(start + 7)
+    const advance = (n, p) => {
+      for (let i = 0; i < n; i++) life.update(0.05, p, null, false)
+    }
+    advance(120, stop)
+    const delta = car.d - start,
+      speed = car.speed,
+      rider = life.stable.position.clone()
+    advance(120, { x: 10, z: 8 })
+    return {
+      sets,
+      delta,
+      speed,
+      resumed: car.d - start,
+      rider: rider.distanceTo(life.stable.position),
+      walk: life.walkers[0].clock,
+      ball: life.kids[0].rotation.y,
+    }
+  })
+  assert.deepEqual(
+    result.sets.map((r) => r[0]),
+    [193, 188, 373],
+  )
+  for (const [, w, h, d] of result.sets)
+    assert.ok(w <= 7.861 && d <= 5.921 && h <= 6.851 && h > 0, JSON.stringify(result))
+  assert.ok(
+    result.delta <= 4.001 && result.delta >= 3.9 && result.speed < 0.01 && result.resumed > 10,
+    JSON.stringify(result),
+  )
+  assert.ok(result.rider > 2 && result.walk > 10 && result.ball > 1)
 })

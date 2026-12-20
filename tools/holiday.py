@@ -1,0 +1,215 @@
+"""Rebuild 07 from the 06 exports and locally cached OMR files.
+Run python tools/holiday.py CACHE with ldraw.zip (LDraw complete.zip),
+3316.mpd, 3188.mpd and 3063.mpd. See 07/winter-credits.txt for the source URLs and digests.
+"""
+
+import json, sys, zipfile, hashlib
+from pathlib import Path
+from collections import defaultdict
+from functools import cache
+import numpy as np
+
+inputs = {
+    "3316": (
+        1318,
+        1632,
+        {"olivia", "christina"},
+        "5ee9a79477e21dcaf6f5fb3b37ab28ea9a785f2d551c9afa7423a4442e61a57d",
+    ),
+    "3063": (
+        93,
+        107,
+        {"stephanie"},
+        "1a24dca296ebf6b831f91cfdd6f6eef449247630f4f3a12f2667a37c390077cf",
+    ),
+    "3188": (
+        1316,
+        1630,
+        {"sophie", "mia"},
+        "d8845cd5444d7f87ef2e7404b5d21a49e6348a82260f9b2b0c148106d8282093",
+    ),
+}
+root = Path(__file__).resolve().parents[1]
+src, out = root / "06", root / "07"
+folder = Path(sys.argv[1])
+archive = folder / "ldraw.zip"
+library_hash = "5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241"
+if hashlib.sha256(archive.read_bytes()).hexdigest() != library_hash:
+    raise ValueError("Check LDraw release")
+zipdata = zipfile.ZipFile(archive)
+files = {p[6:].lower(): p for p in zipdata.namelist()}
+credit = {}
+
+
+def attribute(name, lines):
+    credit[name] = [lines[0]] + [
+        s
+        for s in lines
+        if s.startswith(("0 Author:", "0 !LICENSE", "0 !HISTORY", "0 !HELP Credit"))
+    ]
+
+
+def line(s):
+    row = s.split(maxsplit=14)
+    return (
+        int(row[1]),
+        np.array(row[2:5], float),
+        np.array(row[5:14], float).reshape(3, 3),
+        row[14].lower().replace("\\", "/"),
+    )
+
+
+def expand(name, sections, base, rot, paint, omit):
+    if name.endswith(".dat"):
+        key = name.split(" - ")[-1][:-4]
+        yield [key, paint, *np.round(base, 6), *np.round(rot.flatten(), 8)]
+        return
+    for s in sections[name]:
+        if not s.startswith("1 "):
+            continue
+        c, x, R, sub = line(s)
+        if sub.split(" - ")[-1][:-4] in omit:
+            continue
+        yield from expand(
+            sub, sections, base + rot @ x, rot @ R, paint if c == 16 else c, omit
+        )
+
+
+@cache
+def surfaces(name):
+    path = next((k + name for k in ("parts/", "p/") if k + name in files), None)
+    if path:
+        lines = zipdata.read(files[path]).decode("utf-8-sig").splitlines()
+    else:
+        lines = embedded[name]
+    attribute(path or name, lines)
+    faces = []
+    for s in lines:
+        if s.startswith("1 "):
+            c, x, R, sub = line(s)
+            for paint, tri in surfaces(sub):
+                faces.append((c if paint == 16 else paint, x + tri @ R.T))
+        elif s.startswith(("3 ", "4 ")):
+            row = s.split()
+            pts = np.array(row[2:], float).reshape(-1, 3)
+            faces.append((int(row[1]), pts[:3]))
+            if len(pts) == 4:
+                faces.append((int(row[1]), pts[[0, 2, 3]]))
+    return faces
+
+
+def pack(name):
+    faces = surfaces(name + ".dat")
+    tris = np.rint(np.array([tri for c, tri in faces]) * 1000).astype(int)
+    normals = np.cross(tris[:, 1] - tris[:, 0], tris[:, 2] - tris[:, 0])
+    lengths = np.linalg.norm(normals, axis=1)
+    normals = normals / np.maximum(lengths[:, None], 1)
+    adjacent = defaultdict(set)
+    vertices, indices = {}, []
+    for tri, n in zip(tris, normals):
+        for p in tri:
+            adjacent[tuple(p)].add(tuple(n))
+    for tri, n, (paint, _), length in zip(tris, normals, faces, lengths):
+        if length == 0:
+            continue
+        for p in tri:
+            group = np.array(sorted(adjacent[tuple(p)]))
+            a = group[group @ n > 0.81].sum(axis=0)
+            key = (*p, *np.rint(a * 127 / np.linalg.norm(a)).astype(int), paint)
+            indices.append(vertices.setdefault(key, len(vertices)))
+    return [[int(v) for row in vertices for v in row], indices]
+
+
+def write(name, data):
+    (out / name).write_text(json.dumps(data, separators=(",", ":")) + "\n")
+
+
+catalog = json.loads((src / "kits.json").read_text())
+known = {part: "" for part in json.loads((src / "parts.json").read_text())["parts"]}
+for f in sorted(src.glob("kit-*.json")):
+    for p in json.loads(f.read_text()):
+        known[p] = f.stem[4:]
+embedded = {}
+needed = set()
+for num, (page, asset, omit, digest) in inputs.items():
+    raw = (folder / (num + ".mpd")).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != digest:
+        raise ValueError(num)
+    sections = {}
+    for s in raw.decode("utf-8-sig").splitlines():
+        if s.startswith("0 FILE "):
+            name = s[7:].lower().strip().replace("\\", "/")
+            sections[name] = rows = []
+        elif s.strip():
+            rows.append(s.strip())
+    first = next(iter(sections))
+    if not any(
+        "!LICENSE Redistributable under CCAL version 2.0" in s for s in sections[first]
+    ):
+        raise ValueError(first)
+    attribute(first, sections[first])
+    for k, v in sections.items():
+        if k.endswith(".dat"):
+            key = k.replace(num + " - ", "")
+            if "parts/" + key not in files:
+                if not any(
+                    "!LICENSE Redistributable under CCAL version 2.0" in s for s in v
+                ):
+                    raise ValueError(key)
+                embedded[key] = [s.replace(num + " - ", "") for s in v]
+    rows = list(expand(first, sections, np.zeros(3), np.eye(3), 16, omit))
+    print(num, len(rows))
+    needed.update(row[0] for row in rows if row[0] not in known)
+    catalog["kits"][num] = dict(
+        source=f"https://library.ldraw.org/omr/sets/{page}",
+        mpd=f"https://library.ldraw.org/media/omr_models/{asset}/{num}-1.mpd",
+        sha256=digest,
+        placements=rows,
+        groups=sorted({known.get(r[0], "winter") for r in rows} - {""}),
+    )
+print("New parts", len(needed))
+meshes = {p: pack(p) for p in sorted(needed)}
+palette = zipdata.read(files["ldconfig.ldr"]).decode("utf-8-sig").splitlines()
+attribute("LDConfig.ldr", palette)
+codes = {r[1] for n in inputs for r in catalog["kits"][n]["placements"]}
+for vertices, _ in meshes.values():
+    codes.update(vertices[6::7])
+for s in palette:
+    if not s.startswith("0 !COLOUR "):
+        continue
+    a = s.split()
+    if int(a[4]) in codes:
+        catalog["materials"].setdefault(
+            a[4],
+            dict(
+                name=a[2],
+                hex=a[6],
+                alpha=int(a[a.index("ALPHA") + 1]) / 255 if "ALPHA" in a else 1,
+            ),
+        )
+assert not (codes - {16} - set(map(int, catalog["materials"]))), (
+    codes - {16} - set(map(int, catalog["materials"]))
+)
+write("kit-winter.json", meshes)
+write("kits.json", catalog)
+with (out / "winter-credits.txt").open("w") as f:
+    print(
+        "Brickside 07 · Additional LDraw credits. See also credits.txt for shared geometry.",
+        file=f,
+    )
+    print(
+        "https://library.ldraw.org/library/updates/complete.zip", library_hash, file=f
+    )
+    print(
+        "CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ and CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+        file=f,
+    )
+    print(
+        "Models flattened, mini-doll assemblies omitted, parts resolved against the pinned library, triangulated and smoothed.",
+        file=f,
+    )
+    for n in inputs:
+        item = catalog["kits"][n]
+        print(item["source"], item["mpd"], item["sha256"], file=f)
+    for name, lines in sorted(credit.items()):
+        print("", name, *lines, sep="\n", file=f)

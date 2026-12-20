@@ -1,4 +1,4 @@
-# Brickside · 19 December 2026
+# Brickside · 20 December 2026
 
 ## Release history and working agreement
 
@@ -11,10 +11,21 @@ The public site follows the root of `main` through GitHub Pages. Each numbered d
 | 03 | Talk, design, review, approve, build and undo | [03/](03/) |
 | 04 | German speech, replay and mute | [04/](04/) and [mac/](mac/) |
 | 05 | LDraw figures, vehicles, eight Friends landmarks, twelve building lots, Deep Cove terrain, weather and local clock. Default for the Mac edition | [05/](05/) |
+| 06 | Hand building, swing, slide, forest and kayak | [06/](06/) |
+| 07 | Christmas Eve deliveries, traffic, pony ride and three more OMR scenes | [07/](07/) |
+
+## 07 · Christmas in Deep Cove
+
+- 07 replaces the fountain with a Christmas tree for this edition. The default snowy Christmas Eve is a preset. Changing weather leaves the game and decorations in place. The seasonal game state is a bounded counter in `brickside.07.parcels`. The first visit imports validated town records from 06 with older fallbacks into `brickside.07.town`. Prior active builds transfer as completed models. The Mac server stays on 05.
+- `life.js` runs two separate road circuits. Traffic brakes for the player, parked vehicle and vehicles ahead. Parking across a lane may stop traffic until the player moves away. Pedestrians follow fixed shopfront routes and the children play a repeating ball game. Agents are scripted scenery, with no autonomous planning or crash simulation. The forest ride uses an arc-length path. Riders control pace and dismount at the trailhead. The pony and walkers use articulated approximations. Reduced-motion mode retains the existing render-on-input behavior.
+- `christmas.js` runs the three deliveries. The arrow visits a stop and the next tap delivers. The star lights after the return. The ambient toggle also controls synthesized bells. Player-built sets use the twelve stable plot keys. The new scenery sets appear in the workshop only.
+- Regenerate the additional geometry from a local cache with Python 3 and NumPy via `python tools/holiday.py CACHE`. Save the three original MPDs from [winter-credits.txt](07/winter-credits.txt) under their set numbers with the .mpd suffix. Save the pinned complete.zip as ldraw.zip. The importer refuses changed hashes, flattens submodels, omits the individual mini-dolls, uses existing 06 parts where possible and records additional authors. The catalog retains original placement rotations, including MPD rounding. The file obtained for 41040 at media/omr_models/227/41040-1.mpd identified itself internally as 40140 Flower Cart and was excluded.
+- To regenerate just the three previews, serve the repository on port 8125 and run `node tools/kit-previews.cjs 8125 07` with Playwright and Chromium installed. Use `node --test tests/holiday.mjs` and `node --test --test-name-pattern="07 ·" tests/play.mjs`. Verify on physical mobile hardware before making frame-rate claims.
+
 
 ## Release 06 · Public browser game
 
-The root opens [06](06/). Prior directories and the Mac service are unchanged. The first 06 visit copies validated plots from 05 (fallback 04 or 03) to `brickside.06.town`. Builds under construction in 05 transfer as complete. Avatar, sound, weather and view preferences remain shared. No new network service or credentials.
+[06](06/) remains available. Prior directories and the Mac service are unchanged. The first 06 visit copies validated plots from 05 (fallback 04 or 03) to `brickside.06.town`. Builds under construction in 05 transfer as complete. Avatar, sound, weather and view preferences remain shared. No new network service or credentials.
 
 - `grid.js` validates five-integer placement records [column, row, shape index, quarter turn, colour index]. Replay computes the first supported level on a 16 × 12 plate. Maximum 256 bricks and ten courses per lot. Overhangs require one attached stud. There is no structural solver. Edit a custom site via `bench.js`. Undo the last brick there. The crew replacement dialog can replace a manual model and its own undo restores that model. New manual edits retire older crew undo entries for the same site.
 - `outings.js` controls the seat pivot, damped pendulum, timed climb, gravity along the segmented chute, moving hulls and steering. The playable boat launches along a narrow straight channel. The paddle area is bounded. Return to dock resets the boat. Sailboat paths follow wind-scaled loops. Water physics and limb contacts are approximations.

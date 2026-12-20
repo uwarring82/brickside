@@ -1,0 +1,3342 @@
+Brickside 07 · Additional LDraw credits. See also credits.txt for shared geometry.
+https://library.ldraw.org/library/updates/complete.zip 5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ and CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Models flattened, mini-doll assemblies omitted, parts resolved against the pinned library, triangulated and smoothed.
+https://library.ldraw.org/omr/sets/1318 https://library.ldraw.org/media/omr_models/1632/3316-1.mpd 5ee9a79477e21dcaf6f5fb3b37ab28ea9a785f2d551c9afa7423a4442e61a57d
+https://library.ldraw.org/omr/sets/93 https://library.ldraw.org/media/omr_models/107/3063-1.mpd 1a24dca296ebf6b831f91cfdd6f6eef449247630f4f3a12f2667a37c390077cf
+https://library.ldraw.org/omr/sets/1316 https://library.ldraw.org/media/omr_models/1630/3188-1.mpd d8845cd5444d7f87ef2e7404b5d21a49e6348a82260f9b2b0c148106d8282093
+
+1010455.dat
+0 1010455
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !HISTORY 2021-03-20 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2021-03-20 [RainbowDolphin] File preparation for LDraw Parts Tracker
+
+1010462.dat
+0 1010462
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !HISTORY 2021-03-20 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2021-03-20 [RainbowDolphin] File preparation for LDraw Parts Tracker
+
+1010470.dat
+0 1010470
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !HISTORY 2021-03-20 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2021-03-20 [RainbowDolphin] File preparation for LDraw Parts Tracker
+
+1010471.dat
+0 1010471
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !HISTORY 2021-03-20 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2021-03-20 [RainbowDolphin] File preparation for LDraw Parts Tracker
+
+1010475.dat
+0 1010475
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !HISTORY 2021-03-20 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2021-03-20 [RainbowDolphin] File preparation for LDraw Parts Tracker
+
+1010480.dat
+0 1010480
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !HISTORY 2021-03-20 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2021-03-20 [RainbowDolphin] File preparation for LDraw Parts Tracker
+
+1010481.dat
+0 1010481
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !HISTORY 2021-03-20 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2021-03-20 [RainbowDolphin] File preparation for LDraw Parts Tracker
+
+3063 - heartlake flying club.ldr
+0 Heartlake Flying Club
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !HISTORY 2016-02-17 [legolijntje] Updated ~moved references and swapped inlined parts for official ones
+
+3188 - main.ldr
+0 main
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+
+3316 - main.ldr
+0 main
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+
+LDConfig.ldr
+0 LDraw.org Configuration File
+0 Author: LDraw.org
+
+p/1-16chrd.dat
+0 Chord 0.0625
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+
+p/1-16cyli.dat
+0 Cylinder 0.0625
+0 Author: Marc Klein [marckl]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-03-02 [PTadmin] Official Update 2004-01
+0 !HISTORY 2004-12-11 [nielsk] Recreated using Primitive Generator, Edge lines fixed, BFC changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/1-16edge.dat
+0 Circle 0.0625
+0 Author: Marc Klein [marckl]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-03-02 [PTadmin] Official Update 2004-01
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/1-16ndis.dat
+0 Disc Negative 0.0625
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/1-16ring4.dat
+0 Ring  4 x 0.0625
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-03-23 [OrionP] Moved from 1-16rin4.dat
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/1-16tndis.dat
+0 Disc Negative Truncated 0.0625
+0 Author: Massimo Maso [Sirio]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-05-07 [PTadmin] Official Update 2022-03
+
+p/1-4chrd.dat
+0 Chord 0.25
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
+0 !HISTORY 2007-10-09 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-08-02 [MMR1988] Re-creation with PrimGen2 and Rectifier
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+0 !HISTORY 2023-10-27 [OrionP] Change author to MMR1988 from hafhead
+0 !HISTORY 2023-10-31 [OrionP] Official Update 2023-05
+
+p/1-4cyli.dat
+0 Cylinder 0.25
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement.
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/1-4cylo.dat
+0 Cylinder Open 0.25
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+
+p/1-4cyls.dat
+0 Cylinder Sloped 0.25
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-07-03 [sbliss] Added BFC statement
+0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/1-4cyls2.dat
+0 Cylinder Sloped 0.25 Convex
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-02-01 [PTadmin] Official Update 1999-01
+0 !HISTORY 2002-07-03 [sbliss] Added BFC statement, reformatted title to fit 0.27 convention
+0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/1-4disc.dat
+0 Disc 0.25
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement.
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/1-4edge.dat
+0 Circle 0.25
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/1-4ndis.dat
+0 Disc Negative 0.25
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC Statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/1-4ring1.dat
+0 Ring  1 x 0.25
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2000-05-07 [PTadmin] Official Update 2000-01
+0 !HISTORY 2002-11-22 [hafhead] Added BFC statement
+0 !HISTORY 2002-11-30 [PTadmin] Official Update 2002-05
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/1-4ring13.dat
+0 Ring 13 x 0.25
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2024-01-22 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/1-4ring14.dat
+0 Ring 14 x 0.25
+0 Author: Franklin W. Cain [fwcain]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-03-23 [OrionP] Moved from 1-4rin14.dat
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/1-4ring2.dat
+0 Ring  2 x 0.25
+0 Author: Franklin W. Cain [fwcain]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2001-12-31 [PTadmin] Official Update 2001-03
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2014-12-25 [MMR1988] Fixed a rounding issue
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+
+p/1-4ring3.dat
+0 Ring  3 x 0.25
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2003-01-21 [cavehop] Update Added BFC and 1 digit of significance
+0 !HISTORY 2003-05-21 [cavehop] Corrected values as indicated by pneaster
+0 !HISTORY 2003-06-12 [cavehop] Re-corrected values as indicated by pneaster
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-04 [Holly-Wood] Complete re-write, original by Karim Nassar
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/1-4tang.dat
+0 Disc Negative Tangent 0.25
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+0 !HISTORY 2024-01-08 [Holly-Wood] Complete re-write, original by westrate
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/1-8chrd.dat
+0 Chord 0.125
+0 Author: Orion Pobursky [OrionP]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2023-10-27 [OrionP] Rebuilt with PrimGen2, original author westrate
+0 !HISTORY 2023-10-31 [OrionP] Official Update 2023-05
+
+p/1-8cyli.dat
+0 Cylinder 0.125
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2004-12-11 [nielsk] Recreated using Primitive Generator, Edge lines fixed, BFC changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/1-8cylo.dat
+0 Cylinder Open 0.125
+0 Author: Tim Gould [timgould]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+
+p/1-8edge.dat
+0 Circle 0.125
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/1-8ndis.dat
+0 Disc Negative 0.125
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/1-8ring12.dat
+0 Ring 12 x 0.125
+0 Author: Mikkel Bech Jensen [gaia]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2018-01-30 [PTadmin] Official Update 2018-01
+
+p/1-8ring18.dat
+0 Ring 18 x 0.125
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-06-13 [pneaster] Fixed part
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-02-06 [Holly-Wood] Complete regeneration, original by jriley
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/1-8ring19.dat
+0 Ring 19 x 0.125
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-06-13 [pneaster] Fixed part
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-30 [Holly-Wood] Complete regeneration, original by jriley
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/1-8ring4.dat
+0 Ring  4 x 0.125
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2024-01-14 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/1-8ring8.dat
+0 Ring  8 x 0.125
+0 Author: Paul Easter [pneaster]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/1-8sphc.dat
+0 Sphere 0.175 x  1.1414 Cut Off
+0 Author: Franklin W. Cain [fwcain]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
+0 !HISTORY 2007-10-08 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/1-8sphe.dat
+0 Sphere 0.125
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2000-08-01 {Axel Poque} fixes to resolve L3P error messages.
+0 !HISTORY 2000-08-01 {Manfred Moolhuysen} fixes to resolve L3P error messages.
+0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
+0 !HISTORY 2002-03-28 [hafhead] Made BFC compliant
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-09-12 [MagFors] Changed winding, removed duplicated cond-line, optimized filesize
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+0 !HISTORY 2012-07-01 [tcobbs] Replaced with geometry from LDView
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+
+p/1-8tndis.dat
+0 Disc Negative Truncated 0.125
+0 Author: Massimo Maso [Sirio]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+p/2-4chrd.dat
+0 Chord 0.5
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+
+p/2-4con3.dat
+0 Cone  3 x 0.5
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2018-01-29 [Philo] Regenerated for tangent condlines on ends
+0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+0 !HISTORY 2024-01-18 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/2-4con4.dat
+0 Cone  4 x 0.5
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2012-02-16 [Philo] Recreated CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/2-4cylc.dat
+0 Cylinder Closed 0.5
+0 Author: Alex Taylor [anathema]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+p/2-4cyli.dat
+0 Cylinder 0.5
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement; compacted code
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2004-12-11 [nielsk] Recreated using Primitive Generator, Edge lines fixed, BFC changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/2-4cylo.dat
+0 Cylinder Open 0.5
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+
+p/2-4cyls.dat
+0 Cylinder Sloped 0.5
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-05-08 [OrionP] Made BFC Compliant
+0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/2-4disc.dat
+0 Disc 0.5
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/2-4edge.dat
+0 Circle 0.5
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/2-4ndis.dat
+0 Disc Negative 0.5
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement; compacted code
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/2-4rin15.dat
+0 ~Ring 15 x 0.5 (Obsolete)
+0 Author: Alex Taylor [anathema]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+0 !HISTORY 2024-03-23 [OrionP] Obsolete, use 2-4ring15.dat
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/2-4ring1.dat
+0 Ring  1 x 0.5
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
+0 !HISTORY 2002-08-31 [izanette] Modified with WINDZ for BFC compliance
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/2-4ring13.dat
+0 Ring 13 x 0.5
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2024-01-26 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/2-4ring14.dat
+0 Ring 14 x 0.5
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2024-01-22 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/2-4ring2.dat
+0 Ring  2 x 0.5
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/2-4ring3.dat
+0 Ring  3 x 0.5
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2003-01-21 [cavehop] Update Added BFC and some header info
+0 !HISTORY 2003-03-12 [PTadmin] Official Update 2003-01
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/2-4ring4.dat
+0 Ring  4 x 0.5
+0 Author: Paul Easter [pneaster]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
+0 !HISTORY 2003-06-11 [pneaster] Corrected Values
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/2-8sphe.dat
+0 Sphere 0.25
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-08-31 [izanette] Modified with WINDZ for BFC compliance
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/3-16chrd.dat
+0 Chord 0.1875
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/3-16cyli.dat
+0 Cylinder 0.1875
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-03-02 [PTadmin] Official Update 2004-01
+0 !HISTORY 2004-12-11 [nielsk] Recreated using Primitive Generator, Edge lines fixed, BFC changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/3-16cylo.dat
+0 Cylinder Open 0.1875
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+p/3-16edge.dat
+0 Circle 0.1875
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-03-02 [PTadmin] Official Update 2004-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/3-4cyli.dat
+0 Cylinder 0.75
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement; compacted code
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2004-12-11 [nielsk] Recreated using Primitive Generator, Edge lines fixed, BFC changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/3-4cylo.dat
+0 Cylinder Open 0.75
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+
+p/3-4edge.dat
+0 Circle 0.75
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/3-4ndis.dat
+0 Disc Negative 0.75
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement; compacted code
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/3-4ring2.dat
+0 Ring  2 x 0.75
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/3-8chrd.dat
+0 Chord 0.375
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-01-07 [Steffen] added primitive code for POVray
+0 !HISTORY 2004-03-18 [mkennedy] removed pov code and rearanged polygons.
+0 !HISTORY 2004-09-12 [cwdee] reversed winding and standardised precision
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/3-8cyli.dat
+0 Cylinder 0.375
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-05-08 [OrionP] Made BFC compliant
+0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
+0 !HISTORY 2004-12-11 [nielsk] Recreated using Primitive Generator, Edge lines fixed, BFC changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/3-8cylo.dat
+0 Cylinder Open 0.375
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+p/3-8edge.dat
+0 Circle 0.375
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/3-8ndis.dat
+0 Disc Negative 0.375
+0 Author: Alex Taylor [anathema]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+p/3-8ring12.dat
+0 Ring 12 x 0.375
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-03-23 [OrionP] Moved from 3-8rin12.dat
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/3-8ring2.dat
+0 Ring  2 x 0.375
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2024-01-11 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/3-8ring3.dat
+0 Ring  3 x 0.375
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-10 [nielsk] changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/4-4con0.dat
+0 Cone  0 x 1.0
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2024-01-11 [Holly-Wood] Complete re-write, original by WilliamH
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/4-4con1.dat
+0 Cone  1 x 1.0
+0 Author: Steve Bliss [sbliss]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-08-19 [sbliss] Renamed 4-4con12.dat to 4-4con1.dat, Moved all conditional lines before quads
+0 !HISTORY 2000-05-07 [PTadmin] Official Update 2000-01
+0 !HISTORY 2002-12-11 [cwdee] Standardised title and made BFC compliant
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW, reordered
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/4-4con11.dat
+0 Cone 11 x 1.0
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-19 [Holly-Wood] Complete regeneration, original by jriley
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/4-4con15.dat
+0 Cone 15 x 1.0
+0 Author: Michael Heidemann [mikeheide]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+
+p/4-4con18.dat
+0 Cone 18 x 1.0
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+
+p/4-4con19.dat
+0 Cone 19 x 1.0
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/4-4con2.dat
+0 Cone  2 x 1.0
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-03-02 [PTadmin] Official Update 2004-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-04 [Holly-Wood] Complete regeneration, original by jriley
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/4-4con3.dat
+0 Cone  3 x 1.0
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/4-4con4.dat
+0 Cone  4 x 1.0
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-07 [Holly-Wood] Complete regeneration, original by jriley
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/4-4con5.dat
+0 Cone  5 x 1.0
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/4-4con6.dat
+0 Cone  6 x 1.0
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/4-4con7.dat
+0 Cone  7 x 1.0
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/4-4con9.dat
+0 Cone  9 x 1.0
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-11 [Holly-Wood] Complete regeneration, original by jriley
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/4-4cylc.dat
+0 Cylinder Closed 1.0
+0 Author: Alex Taylor [anathema]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2008-12-29 [cwdee] Removed one disc
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+p/4-4cylc3.dat
+0 Cylinder Closed 1.0 without Top or Bottom Edge Lines
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/4-4cyli.dat
+0 Cylinder 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement; merged headers from files in distributions LDraw 0.27 and Complete.
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2004-12-14 [guyvivan] BFC CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/4-4cylo.dat
+0 Cylinder Open 1.0
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/4-4cyls.dat
+0 Cylinder Sloped 1.0
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/4-4cylse.dat
+0 Cylinder Sloped 1.0 with Edge
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2022-12-04 [SwampKryakwa] Combination of cyls and edge instead of pure geometry
+0 !HISTORY 2023-03-05 [OrionP] Official Update 2023-01
+0 !HISTORY 2024-01-14 [Holly-Wood] Complete re-write, original by Brickaneer
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/4-4disc.dat
+0 Disc 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/4-4edge.dat
+0 Circle 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/4-4ering.dat
+0 Adapter Ring Triangles to Normal 1.0
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+
+p/4-4ndis.dat
+0 Disc Negative 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement; compacted code
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/4-4ring1.dat
+0 Ring  1 x 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-04-08 [BrickCaster] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-08-26 [cwdee] Switch polygon winding and rename
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/4-4ring10.dat
+0 Ring 10 x 1.0
+0 Author: Paul Easter [pneaster]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-12-19 [MagFors] Corrected with Primitive Generator 2
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+0 !HISTORY 2024-03-23 [OrionP] Moved from 4-4rin10.dat
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/4-4ring2.dat
+0 Ring  2 x 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-04-05 [hafhead] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-08-26 [cwdee] Switch polygon winding and rename
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/4-4ring22.dat
+0 Ring 22 x 1.0
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2024-01-28 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/4-4ring3.dat
+0 Ring  3 x 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-04-05 [hafhead] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-08-26 [cwdee] Switch polygon winding and rename
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/4-4ring39.dat
+0 Ring 39 x 1.0
+0 Author: Michael Heidemann [mikeheide]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2024-03-23 [OrionP] Moved from 4-4rin39.dat
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/4-4ring4.dat
+0 Ring  4 x 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-04-08 [BrickCaster] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-08-26 [cwdee] Switch polygon winding and rename
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/4-4ring7.dat
+0 Ring  7 x 1.0
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-04-05 [hafhead] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-08-26 [cwdee] Switch polygon winding and rename
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/4-4ring8.dat
+0 Ring  8 x 1.0
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/4-8sphe.dat
+0 Sphere 0.5
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-08-31 [izanette] Modified with WINDZ for BFC compliance
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/48/1-12chrd.dat
+0 Hi-Res Chord 0.0833
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-09 [Holly-Wood] Complete re-write, original by westrate
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/48/1-12cyli.dat
+0 Hi-Res Cylinder 0.0833
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-08 [Holly-Wood] Complete regeneration, original by westrate
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/48/1-12edge.dat
+0 Hi-Res Circle 0.0833
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-07 [Holly-Wood] Complete regeneration, original by westrate
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/48/1-4cyli.dat
+0 Hi-Res Cylinder 0.25
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2002-02-28 [hafhead] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [guyvivan] Made BFC'ed CCW (2005-12-06)
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-03 [MagFors] Complete regeneration, original by Manfred Moolhuysen
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/48/1-4edge.dat
+0 Hi-Res Circle 0.25
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-03-17 [MagFors] Updated description
+0 !HISTORY 2010-05-21 [mikeheide] BFC'ed and compacted numbers (saved 10% filesize)
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2024-01-02 [MagFors] Complete regeneration, original by Manfred Moolhuysen
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/48/4-4aring.dat
+0 Adapter Ring Hi-Res to Normal 1.0
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+
+p/48/4-4con1.dat
+0 Hi-Res Cone  1 x 1.0
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-27 [Philo] Changed to CCW
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+
+p/48/4-4con12.dat
+0 Hi-Res Cone 12 x 1.0
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2024-01-22 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/48/4-4con2.dat
+0 Hi-Res Cone  2 x 1.0
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-27 [Philo] Changed to CCW
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+
+p/48/4-4con9.dat
+0 Hi-Res Cone  9 x 1.0
+0 Author: Alex Taylor [anathema]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/48/4-4cyli.dat
+0 Hi-Res Cylinder 1.0
+0 Author: Paul Easter [pneaster]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-27 [Philo] Changed to CCW
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+
+p/48/4-4edge.dat
+0 Hi-Res Circle 1.0
+0 Author: Paul Easter [pneaster]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-01-15 [MagFors] BFC'ed, title changed from Edge to Circle
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/48/4-4ring13.dat
+0 Hi-Res Ring 13 x 1.0
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2012-02-27 [Philo] Changed to CCW
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+0 !HISTORY 2024-03-23 [OrionP] Moved from 48\4-4rin13.dat
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/48/4-4ring14.dat
+0 Hi-Res Ring 14 x 1.0
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2024-01-21 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/5-16chrd.dat
+0 Chord 0.3125
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/5-16cyli.dat
+0 Cylinder 0.3125
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+
+p/5-16cylo.dat
+0 Cylinder Open 0.3125
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+p/5-16edge.dat
+0 Circle 0.3125
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+
+p/5-8chrd.dat
+0 Chord 0.625
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+
+p/5-8cyli.dat
+0 Cylinder 0.625
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
+0 !HISTORY 2004-12-11 [nielsk] Recreated using Primitive Generator, Edge lines fixed, BFC changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/5-8cylo.dat
+0 Cylinder Open 0.625
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+p/5-8edge.dat
+0 Circle 0.625
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/7-16chrd.dat
+0 Chord 0.4375
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2024-01-10 [Holly-Wood] Complete re-write, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/7-16cyli.dat
+0 Cylinder 0.4375
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-03 [MagFors] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/7-16cylo.dat
+0 Cylinder Open 0.4375
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
+
+p/7-16disc.dat
+0 Disc 0.4375
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-21 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/7-16edge.dat
+0 Circle 0.4375
+0 Author: Orion Pobursky [OrionP]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/7-16ndis.dat
+0 Disc Negative 0.4375
+0 Author: Alex Taylor [anathema]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/7-16ring3.dat
+0 Ring  3 x 0.4375
+0 Author: Alex Taylor [anathema]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2024-03-23 [OrionP] Moved from 7-16rin3.dat
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/7-8edge.dat
+0 Circle 0.875
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/axl3ho10.dat
+0 Technic Axle Hole Semi-Reduced Tooth Surface
+0 Author: Santeri Piippo [arezey]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/axl3hol2.dat
+0 Technic Axle Hole Semi-Reduced Side Edges
+0 Author: Santeri Piippo [arezey]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/axl3hol3.dat
+0 Technic Axle Hole Semi-Reduced Tooth Outer Edges
+0 Author: Santeri Piippo [arezey]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/axl3hol8.dat
+0 Technic Axle Hole Semi-Reduced Perimeter
+0 Author: Santeri Piippo [arezey]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/axl3hol9.dat
+0 Technic Axle Hole Semi-Reduced Tooth Inner Edges
+0 Author: Santeri Piippo [arezey]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/box0.dat
+0 Box with 0 Faces and All Edges
+0 Author: Santeri Piippo [arezey]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+
+p/box2-5.dat
+0 Box with 2 Faces without 5 Edges
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/box2-7.dat
+0 Box with  2 Faces without  7 Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-02 [Holly-Wood] Complete re-write, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box2-9p.dat
+0 Box with  2 Faces with  3 Parallel Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+0 !HISTORY 2024-01-04 [Holly-Wood] Complete re-write, original by Duq
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box3-3.dat
+0 Box with 3 Adjacent Faces and 3 Missing Edges
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-09-15 [PTadmin] Official Update 2004-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/box3u12.dat
+0 Box with 3 Parallel Faces without Any Edges
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+p/box3u2p.dat
+0 Box with 3 Faces without 2 Parallel Edges
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-03-12 [PTadmin] Official Update 2003-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/box3u4a.dat
+0 Box with 3 Faces without 4 Adjacent Edges
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+p/box3u4p.dat
+0 Box with  3 Faces without  4 Parallel Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2024-01-03 [Holly-Wood] Complete re-write, original by LordAdmiral
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box3u5p.dat
+0 Box with  3 Faces without  5 Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+0 !HISTORY 2024-01-02 [Holly-Wood] Complete re-write, original by WilliamH
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box3u6.dat
+0 Box with  3 Faces without  6 Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+0 !HISTORY 2024-01-04 [Holly-Wood] Complete re-write, original by WilliamH
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box3u8p.dat
+0 Box with 3 Faces and 4 Parallel Edges
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-12-13 [hafhead] Made BFC compliant
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/box4-1.dat
+0 Box with 4 Faces without 1 Edge
+0 Author: Tore Eriksson [Tore_Eriksson]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
+0 !HISTORY 2002-04-05 [hafhead] Made BFC compliant
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/box4-2p.dat
+0 Box with  4 Faces without  2 Parallel Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-03 [Holly-Wood] Complete re-write, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box4-4a.dat
+0 Box with  4 Faces without  4 Adjacent Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
+0 !HISTORY 2002-12-13 [hafhead] Made BFC compliant
+0 !HISTORY 2003-03-12 [PTadmin] Official Update 2003-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-03 [Holly-Wood] Complete re-write, original by Manfred Moolhuysen
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box4-7a.dat
+0 Box with  4 Faces without  7 Adjacent Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
+0 !HISTORY 2002-12-13 [hafhead] Made BFC compliant
+0 !HISTORY 2003-03-12 [PTadmin] Official Update 2003-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-03 [Holly-Wood] Complete re-write, original by Manfred Moolhuysen
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box4.dat
+0 Box with 4 Faces (2 Parallel Pairs) and All Edges
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-04-03 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/box4o4a.dat
+0 Box with 4 Faces (2 Parallel Pairs) without Bottom Edges
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/box4o8a.dat
+0 Box with 4 Faces (2 Parallel Pairs) without Top and Bottom Edges
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/box4t.dat
+0 Box with 4 Adjacent Faces and All Edges
+0 Author: Tore Eriksson [Tore_Eriksson]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1997-09-29 [PTadmin] Official Update 1997-15
+0 !HISTORY 2002-08-31 [izanette] Modified with WINDZ for BFC compliance
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/box5-1.dat
+0 Box with 5 Faces without 1 Edge
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+
+p/box5-12.dat
+0 Box with 5 Faces without Any Edges
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+p/box5-4a.dat
+0 Box with  5 Faces without  4 Adjacent Edges
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-03 [Holly-Wood] Complete re-write, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/box5.dat
+0 Box with 5 Faces and All Edges
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-04-03 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/bump5000.dat
+0 Bump 1.0 x 0.5
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+
+p/clip15.dat
+0 Clip for Round Arm 4 LDU without Adapter
+0 Author: Gerald Lasser [GeraldLasser]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2019-12-03 [GeraldLasser] extracted from clip7 and closed gaps with 1-16chrd
+0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+0 !HISTORY 2024-02-10 [MagFors] Changed 'Adaptor' to 'Adapter' in description
+0 !HISTORY 2024-02-10 [MagFors] Removed rotated primitives, closed gaps
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/clip2.dat
+0 Vertical Clip for Bricks
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-10-16 [Holly-Wood] Changed origin, made primitive, rectified
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+
+p/clip4.dat
+0 Clip for Roadsign and Click-Hinge
+0 Author: Franklin W. Cain [fwcain]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
+0 !HISTORY 2004-10-01 [sbliss] BFC'ed
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/connect.dat
+0 Technic Pin 1.0 with Base Collar
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-06-30 [OrionP] Applied lip code from connect5.dat
+0 !HISTORY 2002-07-03 [sbliss] Made BFC compliant, replaced quads with ring3
+0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
+0 !HISTORY 2004-12-18 [guyvivan] Improve holes and use more primitives
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-15 [cwdee] Update ring3 to 4-4ring3
+0 !HISTORY 2010-02-19 [Philo] Added condlines
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/connhole.dat
+0 Technic Connector Hole Long
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2005-07-09 [mikeheide] use 4-4ring8 primitive
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+0 !HISTORY 2024-01-05 [MagFors] Complete rewrite, original by t.woelk
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/empty.dat
+0 Empty
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+0 !HISTORY 2025-08-13 [OrionP] Fix comments
+0 !HISTORY 2025-08-31 [OrionP] Official Update 2025-08
+
+p/peghole.dat
+0 Peg Hole End
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-05-01 [mkennedy] replace code with ring3
+0 !HISTORY 2002-05-01 [sbliss] BFC
+0 !HISTORY 2002-06-11 [PTadmin] Official Update 2002-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-14 [cwdee] Update ring3 to 4-4ring3
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/r04o1000.dat
+0 Torus Outside  1 x 1.0000 x 0.25
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+
+p/r04o1375.dat
+0 Torus Outside  1 x 1.3750 x 0.25
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+
+p/r04o1500.dat
+0 Torus Outside  1 x 1.5000 x 0.25
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2013-09-27 [MMR1988] Recreated to fix condlines
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+
+p/rect.dat
+0 Rectangle
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-04-05 [hafhead] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/rect1.dat
+0 Rectangle with 1 Edge
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/rect2a.dat
+0 Rectangle with 2 Adjacent Edges
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/rect2p.dat
+0 Rectangle with 2 Parallel Edges
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/rect3.dat
+0 Rectangle with 3 Edges
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] Change winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+p/recte3.dat
+0 Rectangle Empty with 3 Edges
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/recte4.dat
+0 Rectangle Empty with 4 Edges
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+
+p/ribt45.dat
+0 Rib T-Shaped for 45 Degree Plate Edges
+0 Author: Mark Kennedy [mkennedy]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2001-10-29 [jriley] Secondary author
+0 !HISTORY 2009-11-19 [mkennedy] replaced box3u8P with two box2-5, split quad, moved origin
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+
+p/stud.dat
+0 Stud
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/stud12.dat
+0 Stud Underside Cross
+0 Author: Tore Eriksson [Tore_Eriksson]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+
+p/stud2.dat
+0 Stud Open
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2009-06-21 [cwdee] Update ring references to 4-4ring
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+p/stud2a.dat
+0 Stud Open without Base Edges
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2009-06-21 [cwdee] Update ring references to 4-4ring
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+p/stud2s.dat
+0 Stud Tube Open Sliced
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2006-02-20 [guyvivan] Adjust precision
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2024-01-20 [Holly-Wood] Complete re-write, original by DeannaEarley
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+p/stud3.dat
+0 Stud Tube Solid
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/stud3a.dat
+0 Stud Tube Solid without Base Edges
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2002-08-31 [izanette] Modified with WINDZ for BFC compliance
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+p/stud4.dat
+0 Stud Tube Open
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2009-06-21 [cwdee] Update ring references to 4-4ring
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+p/stud4a.dat
+0 Stud Tube Open without Base Edges
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2009-06-21 [cwdee] Update ring references to 4-4ring
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+p/stud4o.dat
+0 Stud Tube Open without Outer Cylinder
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+
+p/stud4od.dat
+0 Stud Tube Open without Outer Cylinder and Top Surface
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+
+p/stud6.dat
+0 Stud Open For Round 2x2 Parts
+0 Author: Steve Bliss [sbliss]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2002-08-27 [mkennedy] Changed top polygons to 3-4ring2
+0 !HISTORY 2002-11-30 [sbliss] Replaced 3-4ring2 with 1-4ring2's
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2020-05-22 [MagFors] used 1-4tang primitive, added condlines
+0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+
+p/stud6a.dat
+0 Stud Open For Round 2x2 Parts without Base Edges
+0 Author: Steve Bliss [sbliss]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2002-08-27 [mkennedy] Changed top polygons to 3-4ring2
+0 !HISTORY 2002-11-30 [sbliss] Replaced 3-4ring2 with 1-4ring2's
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2020-05-22 [MagFors] used 1-4tang primitive, added condlines
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+p/stug-1x2.dat
+0 Stud Group  1 x  2
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/stug-1x3.dat
+0 Stud Group  1 x  3
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/stug-1x4.dat
+0 Stud Group  1 x  4
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/stug-2x2.dat
+0 Stud Group  2 x  2
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-05-04 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2011-07-01 [PTadmin] Renamed from stug2
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/stug-3x1.dat
+0 Stud Group  3 x  1
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/stug-4x1.dat
+0 Stud Group  4 x  1
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+
+p/stug-4x4.dat
+0 Stud Group  4 x  4
+0 Author: Tore Eriksson [Tore_Eriksson]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-10-31 [Steffen] used stug2.dat
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-05-04 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2011-07-01 [PTadmin] Renamed from stug4
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/stug2-1x2.dat
+0 Stud Open Group  1 x  2
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+
+p/stug2-2x2.dat
+0 Stud Open Group  2 x  2
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2011-06-30 [PTadmin] Renamed from stug2a
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/stug2.dat
+0 ~Moved to stug-2x2
+0 Author: [PTadmin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/stug4-1x2.dat
+0 Stud Tube Open Group  1 x  2
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/stug4-2x2.dat
+0 Stud Tube Open Group  2 x  2
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/stug4-3x3.dat
+0 Stud Tube Open Group  3 x  3
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/stug4.dat
+0 ~Moved to stug-4x4
+0 Author: [PTadmin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+p/t01i3333.dat
+0 Torus Inside  1 x 0.3333 x 1
+0 Author: Michael Heidemann [mikeheide]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+0 !HISTORY 2013-09-27 [MMR1988] Recreated to fix condlines
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+
+p/t04o1765.dat
+0 Torus Outside  1 x 0.1765 x 0.25
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2013-09-27 [MMR1988] Recreated to fix condlines
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+0 !HISTORY 2024-02-11 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+p/t04o5000.dat
+0 Torus Outside  1 x 0.5000 x 0.25
+0 Author: Paul Easter [pneaster]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-09-15 [PTadmin] Official Update 2004-03
+0 !HISTORY 2007-12-20 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-22 [Philo] Rebuilt CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+p/t04o6250.dat
+0 Torus Outside  1 x 0.6250 x 0.25
+0 Author: Paul Easter [pneaster]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-12-20 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2011-08-31 [BlackBrick89] Corrected conditional lines
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+
+p/t04o8750.dat
+0 Torus Outside  1 x 0.8750 x 0.25
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+
+p/tri3a4.dat
+0 Triangular Prism with 3 Adjacent Faces without 4 Edges
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+p/triangle.dat
+0 Triangle
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+parts/14769p03.dat
+0 Tile  2 x  2 Round with Round Underside Stud with Magenta and Bright Pink Life Preserver with Curved Bands Pattern
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+0 !HISTORY 2020-09-17 [RainbowDolphin] Subfiled for common print pattern with 4150p08, added Bricklink reference and set numbers
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
+
+parts/15571.dat
+0 Slope Brick 45  1 x  2 Triple with Bottom Stud Holder
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
+
+parts/15573.dat
+0 Plate  1 x  2 with Groove with 1 Centre Stud, without Understud
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+parts/2413.dat
+0 Wing  4 x  9
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-05-08 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [LordAdmiral] BFC'ed, used more primitives (2005-12-19)
+0 !HISTORY 2008-07-08 [WilliamH] Added missing studs (2006-05-08)
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+
+parts/2454a.dat
+0 Brick  1 x  2 x  5 with Hollow Studs and Asymmetric Inner Ridges
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-05-22 [Cheenzo] Based on 2454.dat from James Jessiman
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/2454b.dat
+0 Brick  1 x  2 x  5 with Blocked Open Studs and Symmetric Inner Ridges
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-05-22 [Cheenzo] Based on 2454.dat from James Jessiman
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/2458.dat
+0 Brick  1 x  2 with Pin
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-06-20 [PTadmin] Official Update 1998-06
+0 !HISTORY 2003-06-08 [jriley] made BFC compliant
+0 !HISTORY 2003-10-08 [fwcain] added KEYWORDS
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-05-10 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+parts/2496.dat
+0 Wheel Trolley
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1999-02-01 [PTadmin] Official Update 1999-01
+0 !HISTORY 2003-01-20 [sbliss] Completed header, BFC'ed, substituted primitives for polygons
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-05-13 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2020-06-04 [Sirio] Updated the use of primitives: removed ringr.dat or ringrr.dat, introduced 4-4cylo.dat and 4-4cylc.dat
+0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+
+parts/2654b.dat
+0 Dish  2 x  2 without Rim
+0 Author: Evert-Jan Boer [ejboer]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-06-09 [ejboer] Build from LDD data, modified rim
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+0 !HISTORY 2021-05-20 [MagFors] Used subfile
+0 !HISTORY 2023-03-05 [OrionP] Official Update 2023-01
+
+parts/2655.dat
+0 Plate  2 x  2 Round with 2 Wheel Clips
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-05-17 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [guyvivan] Made BFC compliant (2004-03-27)
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2018-11-25 [cwdee] Update description
+0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+0 !HISTORY 2022-06-01 [Philo] Drilled holes in top plate, minor improvements
+0 !HISTORY 2025-10-11 [MagFors] added more details
+0 !HISTORY 2025-10-27 [OrionP] Official Update 2025-10
+
+parts/3004.dat
+0 Brick  1 x  2
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
+0 !HISTORY 2002-05-07 {Kyle J. Mcdonald} BFC Certification
+0 !HISTORY 2002-06-11 [PTadmin] Official Update 2002-03
+0 !HISTORY 2007-05-07 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2022-08-04 [MagFors] Using subfile
+0 !HISTORY 2022-09-15 [PTadmin] Official Update 2022-05
+0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
+
+parts/30137.dat
+0 Brick  1 x  4 Log
+0 Author: Steve Bliss [sbliss]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1997-10-29 [PTadmin] Official Update 1997-16
+0 !HISTORY 1998-10-15 [PTadmin] Official Update 1998-09
+0 !HISTORY 2007-06-06 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [guyvivan] Made BFC'ed and use more primitives (2005-11-16)
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+
+parts/30151b.dat
+0 Cylinder  2 x  2 x  1.667 with Dome Top and Hollow Stud
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2019-08-20 [Cheenzo] Based on Steve Bliss' design for 30151.dat
+0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+
+parts/30258.dat
+0 Roadsign Clip-on  2 x  2 Square
+0 Author: Franklin W. Cain [fwcain]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-07-08 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-08 [PTadmin] Renamed from 470 (2007-08-02)
+0 !HISTORY 2009-10-02 [Eldar] Add BFC
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+parts/30261.dat
+0 Roadsign Clip-on  2 x  2 Round
+0 Author: Franklin W. Cain [fwcain]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-07-08 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-09-21 [PTadmin] Renamed from 469
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+0 !HISTORY 2017-07-10 [MagFors] bfc'd
+0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+
+parts/3030.dat
+0 Plate  4 x 10
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
+0 !HISTORY 2002-05-07 {Kyle J. Mcdonald} BFC Certification
+0 !HISTORY 2002-06-11 [PTadmin] Official Update 2002-03
+0 !HISTORY 2007-06-07 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
+
+parts/30367c.dat
+0 Cylinder  2 x  2 with Dome Top with Axle Hole and Hollow Stud
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+
+parts/30503.dat
+0 Plate  4 x  4 without Corner
+0 Author: Ronald Scott Moody [rmoody]
+0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-03-11 [izanette] Secondary author
+0 !HISTORY 2003-03-12 [PTadmin] Official Update 2003-01
+0 !HISTORY 2007-06-10 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2013-08-14 [theJudeAbides] Used more primitives, corrected stud notches
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+
+parts/30586.dat
+0 Plate  2 x  8 with Door Rail
+0 Author: Guy Vivan [guyvivan]
+0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+
+parts/3062bp01.dat
+0 Brick  1 x  1 Round with Paw Prints and Heart Pattern
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/3069bp01.dat
+0 Tile  1 x  2 with Letter Pattern
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-06-03 [Steffen] changed blue lines to quads, BFCed
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-06-13 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2009-08-14 [anathema] Removed edge-lines from pattern
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
+0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+
+parts/3069bp0c.dat
+0 Tile  1 x  2 with Letter and Seal Pattern
+0 Author: Andy Westrate [westrate]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-09-15 [PTadmin] Official Update 2004-03
+0 !HISTORY 2007-06-13 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+parts/3069bpc0.dat
+0 Tile  1 x  2 with 56-Key 'QWERTYUIOP' Keyboard Pattern
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+
+parts/3176.dat
+0 Plate  3 x  2 with Hole
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [guyvivan] BFCed (2004-08-07)
+0 !HISTORY 2008-07-08 [SirBugge] Use hi-res primitives for curve (2004-08-10)
+0 !HISTORY 2008-07-09 [Steffen] Subfiled (2004-10-30)
+0 !HISTORY 2008-07-10 [guyvivan] Replace studs by stug2 (2004-12-30)
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
+0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+0 !HISTORY 2026-04-17 [KnightOfTarenta] Replaced ~Moved to Primitive
+0 !HISTORY 2026-07-30 [OrionP] Official Update 2026-07
+
+parts/3245b.dat
+0 Brick  1 x  2 x  2 with Inside Axle Holder
+0 Author: Steve Bliss [sbliss]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-06-30 [Steffen] BFCed, extended part name
+0 !HISTORY 2004-10-15 [Steffen] removed duplicate lines
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-25 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2020-06-26 [RainbowDolphin] Subfiled for Pattern
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/33121.dat
+0 Animal Crab
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-10-13 {LEGO Universe Team} Original part shape
+0 !HISTORY 2010-02-24 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+parts/33122.dat
+0 Animal Starfish
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-10-13 {LEGO Universe Team} Original part shape
+0 !HISTORY 2010-02-26 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+parts/3626c.dat
+0 Minifig Head with Hollow Stud
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+0 !HISTORY 2022-07-30 [MagFors] Update description
+0 !HISTORY 2022-09-15 [PTadmin] Official Update 2022-05
+
+parts/3678b.dat
+0 Slope Brick 65  2 x  2 x  2 with Centre Tube
+0 Author: Andy Westrate [westrate]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+
+parts/3839b.dat
+0 Plate  1 x  2 with Handles Type 2
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
+0 !HISTORY 2007-06-30 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [DeannaEarley] BFC'd and corrected stud orientation (2005-08-29)
+0 !HISTORY 2008-11-28 [anathema] Used more primitives, fixed gap between arms and supports
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+parts/3878.dat
+0 Minifig Top Hat
+0 Author: Chris Dee [cwdee]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
+0 !HISTORY 2007-06-30 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-03-11 [Steffen] BFCed
+0 !HISTORY 2012-03-15 [Philo] Used more primitives
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2012-12-24 [cwdee] Add category
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+parts/3942c.dat
+0 Cone  2 x  2 x  2 with Hollow Stud Open
+0 Author: Michael Heidemann [mikeheide]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
+0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+
+parts/4150p09.dat
+0 Tile  2 x  2 Round with Brown Paw Print Pattern
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2023-08-25 [OrionP] Official Update 2023-04
+
+parts/42023.dat
+0 Slope Brick Curved  6 x  1 Inverted
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-07-09 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [PTadmin] Moved from 500 (2004-12-06)
+0 !HISTORY 2008-07-08 [technog] corrected math on stud2a, added cond. line (2005-12-30)
+0 !HISTORY 2008-07-09 [technog] made use of stud2s.dat (2006-07-16)
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
+0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+
+parts/4274.dat
+0 Technic Pin  1/2
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-06-08 [jriley] BFC compliant
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-07-04 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2020-06-04 [Sirio] Updated the use of primitives: removed ringr.dat or ringrr.dat
+0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+
+parts/4286.dat
+0 Slope Brick 33  3 x  1
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-06-20 [PTadmin] Official Update 1998-06
+0 !HISTORY 2003-02-03 [sbliss] Completed header; BFC'ed
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-07-04 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2026-02-28 [KnightOfTarenta] Sub-Filed for Pattern
+0 !HISTORY 2026-04-27 [OrionP] Official Update 2026-04
+
+parts/4332.dat
+0 Minifig Broom
+0 Author: Stan Isachenko [angmarec]
+0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-09-03 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2011-09-04 [angmarec] File preparation for LDraw Parts Tracker
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+parts/43713.dat
+0 Wedge  6 x  4 Triple Curved Inverted
+0 Author: John Riley [jriley]
+0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-11-02 [mikeheide] rotated 180 degree; changed name; changed 2 edgelines to optional lines
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+parts/43722.dat
+0 ~Moved to 43722a
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2026-05-31 [OrionP] Official Update 2026-05
+
+parts/43722a.dat
+0 Wing  2 x  3 Right without Chamfer
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-07-04 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2023-03-28 [Sirio] Modified subpart; introduced stud group
+0 !HISTORY 2025-04-27 [OrionP] Official Update 2025-04
+0 !HISTORY 2026-04-25 [MagFors] Renamed from 43722
+0 !HISTORY 2026-05-31 [OrionP] Official Update 2026-05
+
+parts/43723.dat
+0 ~Moved to 43723a
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2026-05-31 [OrionP] Official Update 2026-05
+
+parts/43723a.dat
+0 Wing  2 x  3 Left without Chamfer
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-07-04 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2023-03-28 [Sirio] Modified subpart; introduced stud group
+0 !HISTORY 2025-04-27 [OrionP] Official Update 2025-04
+0 !HISTORY 2026-04-25 [MagFors] Renamed from 43723
+0 !HISTORY 2026-05-31 [OrionP] Official Update 2026-05
+
+parts/43898.dat
+0 Dish  3 x  3 Inverted
+0 Author: John Riley [jriley]
+0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2010-05-09 [cwdee] Remove CATEGORY Round
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2011-12-05 [Philo] Deleted extraneous ring3, regenerated condlines
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2019-05-31 [GeraldLasser] Changed to 48-Segment Primitives
+0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+
+parts/4650852a.dat
+0 Sticker  3.2 x  4.8 with Hay, Pitchfork, First Aid Kit, Stethoscope and Brush
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852b.dat
+0 Sticker  1.9 x  1.4 with Medium Lavender Fish with Yellow Fins
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852c.dat
+0 Sticker  1.9 x  1.9 with Dark Pink Heart and Medical Chart
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852d.dat
+0 Sticker  1.9 x  1.4 with Dark Pink Fish with Yellow Fins
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852e.dat
+0 Sticker  1.9 x  1.9 with X-Ray Dog Skeleton on Medium Lavender Background
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852fc01.dat
+0 Sticker  0.7 x  1.9 with Bandage (Formed)
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2026-05-21 [MagFors] Complete rework, to fit the horse back
+0 !HISTORY 2026-05-31 [OrionP] Official Update 2026-05
+
+parts/4650852g.dat
+0 Sticker  1.9 x  1.9 with Lime Cross and Horse Head in Medium Azure Heart on Medium Lavender Background
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852h.dat
+0 Sticker  1.9 x  1.8 with Dark Pink Fish with Yellow Stripes
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852i.dat
+0 Sticker  2 x  1.8 with Medium Lavender Fish with Yellow Stripes
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852j.dat
+0 Sticker  1.9 x  1.9 with Horse Head Photo and Dog ID on Yellow Background
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852k.dat
+0 Sticker  1.9 x  1.9 with Lime Cross and Hedgehog in Medium Azure Heart on Medium Lavender Background
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852l.dat
+0 Sticker  1.4 x  1.8 with Pink Heart, Yellow Horseshoe, Paw Print and White Heart Monitor Lines on Medium Azur Background
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852m.dat
+0 Sticker  1.9 x  1.9 Round with Dark Pink Scale with Lime Pointer in Medium Azure Circle
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852n.dat
+0 Sticker  1.9 x  1.9 with Vet Clinic Computer Display
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852o.dat
+0 Sticker  1.9 x  3.9 with Hedgehog and Dog on Medium Azur and Medium Lavender Background
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4650852p.dat
+0 Sticker  1.9 x  3.9 with White Horse Head and Lime Cross on Medium Azur and Medium Lavender Background
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+
+parts/4733.dat
+0 Brick  1 x  1 with Studs on Four Sides
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-06-20 [PTadmin] Official Update 1998-06
+0 !HISTORY 2003-06-08 [jriley] BFC compliant
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2004-07-24 [cwdee] Add "Four" to part title
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-07-08 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2023-04-08 [MagFors] Unmirrored stud primitives
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+parts/4735.dat
+0 Brick  1 x  1 x  0.667 Round with Bar and Clip Vertical
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-06-20 [PTadmin] Official Update 1998-06
+0 !HISTORY 1999-05-17 [PTadmin] Official Update 1999-03
+0 !HISTORY 2007-10-26 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2009-05-30 [guyvivan] Made BFC'ed and use more primitives
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+0 !HISTORY 2019-12-03 [GeraldLasser] added Groves and adapted Clip
+0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+
+parts/4856.dat
+0 Wedge  6 x  4 Inverted
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 1998-05-21 [PTadmin] Official Update 1998-05
+0 !HISTORY 2007-07-09 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2014-11-21 [roland] Auto-corrected with libfix version of LDCad 1.4
+0 !HISTORY 2015-01-30 [Steffen] BFCed
+0 !HISTORY 2015-02-27 [MagFors] Closed gaps
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+
+parts/48995.dat
+0 Tile  2 x  3 Rounded with Hole
+0 Author: Steffen [Steffen]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-01 [SirBugge] Changed internal details to fit 48'ing
+0 !HISTORY 2005-01-02 [SirBugge] Fixed a few leftovers
+0 !HISTORY 2009-10-03 [Eldar] Correct bfc invertnext lines
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2014-07-24 [MagFors] Subfiled for pattern
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/57894.dat
+0 Window  1 x  4 x  6 Frame with Three Panes
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-10-13 {LEGO Universe Team} Original part shape
+0 !HISTORY 2010-04-18 [MagFors] File preparation for LDraw Parts Tracker
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+parts/60475a.dat
+0 Brick  1 x  1 with Clip Vertical (Thick U-Clip) and Solid Stud
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-10-16 [Holly-Wood] Changed subpart to primitive clip2.dat; corrected stud orientation
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+0 !HISTORY 2013-08-12 [PTadmin] Renamed from 60475
+0 !HISTORY 2013-08-13 [C3POwen] Updated description to match 60475b; utilised box4t primitive
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
+
+parts/60592.dat
+0 Window  1 x  2 x  2 without Sill
+0 Author: Michael Heidemann [mikeheide]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2008-12-20 {LEGO Universe Team} Original part shape
+0 !HISTORY 2009-01-16 [mikeheide] File preparation for LDraw Parts Tracker
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2012-03-06 [gregteft] Updated to increase primitive use and correct inset for glass.
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+parts/60616a.dat
+0 Door  1 x  4 x  6 Smooth with Square Handle Plinth
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-04-17 [MMR1988] Created by using the data of 60616b
+0 !HISTORY 2014-01-05 [bsupnik] corrected HELP comment on correct placement
+0 !HISTORY 2014-07-05 [MagFors] corrected HELP comment on correct placement
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+parts/61678.dat
+0 Slope Brick Curved  4 x  1
+0 Author: Tim Gould [timgould]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+0 !HISTORY 2013-12-31 [Philo] Subparted for patterns, used curved primitive for top, improved bottom details
+0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+
+parts/6179.dat
+0 Plate  4 x  4 with 4 Studs on One Edge
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-07-16 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [tchang] Add BFC (2008-03-20)
+0 !HISTORY 2008-07-08 [tchang] Change studs orientation (2008-03-28)
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+0 !HISTORY 2019-07-28 [Cheenzo] Subparted for patterns
+0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+0 !HISTORY 2020-05-25 [PTadmin] Update description
+0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+
+parts/6239.dat
+0 Tail Shuttle  2 x  6 x  4
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-07-16 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2014-12-19 [GeraldLasser] BFCed
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+0 !HISTORY 2019-01-13 [technicbasics] Build with subpart
+0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+
+parts/64225.dat
+0 Wedge  4 x  3 Triple Curved without Studs
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-10-21 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2011-10-21 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+
+parts/6936.dat
+0 Tap  1 x  2 with Two Valves
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2007-08-25 {LEGO Universe Team} Original part shape
+0 !HISTORY 2007-10-17 [tchang] File preparation for LDraw Parts Tracker
+0 !HISTORY 2011-06-25 [MagFors] Further improvements
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+0 !HISTORY 2018-01-29 [Philo] Subparted for variant
+0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
+0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+
+parts/90509.dat
+0 Minifig Ski 6L
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+0 !HISTORY 2012-12-24 [cwdee] Update category
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+0 !HISTORY 2024-06-04 [GeraldLasser] Subfiled for Pattern
+0 !HISTORY 2025-07-27 [OrionP] Official Update 2025-07
+
+parts/90540.dat
+0 Minifig Ski Pole
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+0 !HISTORY 2012-12-24 [cwdee] Add category
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+0 !HISTORY 2013-11-30 [PTadmin] Renamed from incorrect number 90514
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+
+parts/92842.dat
+0 Propeller  3 Blade  5.5 Diameter with Technic Peghole and Flat End Blades
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-10-03 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-10-03 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+0 !HISTORY 2021-03-17 [cwdee] Update description
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/93083p03.dat
+0 ~Animal Horse Friends Right with Light Blue Eyes and White Blaze Pattern
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/93084p03.dat
+0 ~Animal Horse Friends Left with Light Blue Eyes and White Blaze Pattern
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/93085p03.dat
+0 Animal Horse Friends with Light Blue Eyes and White Blaze Pattern
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/93085p03d01.dat
+0 Animal Horse Friends with Light Blue Eyes and White Blaze Pattern with Bandage Sticker
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2026-05-23 [MagFors] Changed the origin of the sticker
+0 !HISTORY 2026-05-31 [OrionP] Official Update 2026-05
+
+parts/93088p01.dat
+0 Animal Puppy Standing with Bright Light Blue Eyes and Black Nose and Mouth Pattern
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/93160.dat
+0 Bone 2L
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+parts/96479.dat
+0 Figure Friends Hair Decoration Bow with Pin
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-09-02 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/96480.dat
+0 Figure Friends Hair Brush with Heart on Reverse
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-08-01 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+
+parts/96481.dat
+0 Figure Friends Hair Decoration Butterfly with Pin
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-09-02 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/96482.dat
+0 Figure Friends Comb with Handle and  3 Hearts
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-09-02 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+
+parts/96483.dat
+0 Plant Flower with  5 Rounded Petals with Pin
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-06-19 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2013-06-19 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+parts/96484.dat
+0 Figure Friends Hair Dryer
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-09-02 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+
+parts/96485.dat
+0 Figure Friends Hair Decoration, Heart with Pin
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-08-01 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/96486.dat
+0 Figure Friends Glasses Heart Shaped with Pin
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-09-02 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/96487.dat
+0 Plant Flower with  5 Serrated Petals with Pin
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2016-09-30 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+
+parts/96488.dat
+0 Figure Friends Hand Mirror with Heart on Reverse
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2016-10-06 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+
+parts/96489.dat
+0 Figure Friends Hair Decoration, Star with Pin
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-12-24 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2012-12-24 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+parts/96490.dat
+0 Figure Friends Glasses Oval Shaped with Pin
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-12-24 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2012-12-24 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+parts/98386p01.dat
+0 Animal Puppy Walking with Bright Light Blue Eyes and Black Nose and Mouth Pattern
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+
+parts/98388p01.dat
+0 Animal Friends Bird with Eyes and Red Beak Pattern
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-12-07 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-10-03 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/98393d.dat
+0 Figure Friends Medical Thermometer
+0 Author: Willy Tschager [Holly-Wood]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+0 !HISTORY 2020-10-23 [cwdee] Update description
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/s/14769p03s01.dat
+0 ~Magenta and Bright Pink Life Preserver with Curved Bands Pattern for Tile  2 x  2 Round Common
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-12-23 [Philo] Original Pattern for 14769p03
+0 !HISTORY 2020-09-16 [RainbowDolphin] Subfiled for common use of 4150p08 and 14769p03, and added 4-4ering for prim substitution
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/s/14769s01.dat
+0 ~Tile  2 x  2 Round with Round Underside Stud without Top Face
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/s/15535s02.dat
+0 ~Tile  2 x  2 Round with Hole - 1/4
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+parts/s/2454as01.dat
+0 ~Brick  1 x  2 x  5 with Hollow Studs and Asymmetric Inner Ridges without Front Face
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/s/2454as02.dat
+0 ~Brick  1 x  2 x  5 with Hollow Studs and Asymmetric Inner Ridges - Hollow Studs
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/s/2454bs01.dat
+0 ~Brick  1 x  2 x  5 with Blocked Open Studs and Symmetric Inner Ridges without Front Face
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/s/2454s02.dat
+0 ~Brick  1 x  2 x  5 Common Geometry
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/s/2654bs01.dat
+0 ~Dish  2 x  2 without Rim - Stud with Quarter Edge
+0 Author: Evert-Jan Boer [ejboer]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+parts/s/2654bs02.dat
+0 ~Dish  2 x  2 without Rim without Patternable Surfaces Including Cond-Lines
+0 Author: Gerald Lasser [GeraldLasser]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2021-04-03 [GeraldLasser] Subfiled from Main File by Jan Boer [ejboer]
+0 !HISTORY 2023-03-05 [OrionP] Official Update 2023-01
+
+parts/s/3004s01.dat
+0 ~Brick  1 x  2 without Front Face
+0 Author: James Jessiman
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-09-07 [jriley] Subfiling, BFC
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-08-29 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+parts/s/30151s01.dat
+0 ~Cylinder  2 x  2 x  1.667 with Dome Top - Stud Cutout Half
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+0 !HISTORY 2025-05-29 [GeraldLasser] Widened Stud Cut-out to BI Mesh
+0 !HISTORY 2025-07-27 [OrionP] Official Update 2025-07
+
+parts/s/30151s02.dat
+0 ~Cylinder  2 x  2 x  1.667 with Dome Top without Stud
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2019-08-20 [Cheenzo] Based on Steve Bliss' design for original 30151.dat
+0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+
+parts/s/30258s01.dat
+0 ~Roadsign Clip-on  2 x  2 Square without Front Face
+0 Author: Franklin W. Cain [fwcain]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-09-09 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [PTadmin] Renamed from s\470s01 (2007-08-02)
+0 !HISTORY 2009-10-02 [Eldar] BFCed
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+
+parts/s/30367cs01.dat
+0 ~Cylinder  2 x  2 with Dome Top with Axle Hole and Hollow Stud
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+
+parts/s/30367s01.dat
+0 ~Cylinder  2 x  2 with Dome Top Subpart - Quarter
+0 Author: Steve Bliss [sbliss]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
+0 !HISTORY 2007-09-10 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2008-07-07 [PTadmin] Renamed from s\553s01 (2004-11-05)
+0 !HISTORY 2009-10-10 [anathema] Increased use of primitives; fixed gaps in stud closure
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+0 !HISTORY 2012-05-15 [MagFors] Moved part of file, to use it in 30367b and 30367c
+0 !HISTORY 2012-12-23 [MagFors] Divided into quarter section
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+0 !HISTORY 2018-03-26 [cwdee] Replace t04ounit with identical r04o1000
+0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
+0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+
+parts/s/3062bs01.dat
+0 ~Brick  1 x  1 Round with Hollow Stud without Outer Surface
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/3069bs01.dat
+0 ~Tile  1 x  2 with Groove without Top Face
+0 Author: Santeri Piippo [arezey]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+
+parts/s/3245bs01.dat
+0 ~Brick  1 x  2 x  2 with Inside Axle Holder without Front Face
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-07-16 [MagFors] used new subfile
+0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+
+parts/s/3245bs02.dat
+0 ~Brick  1 x  2 x  2 with Inside Axleholder without Side Surfaces
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+
+parts/s/33121s01.dat
+0 ~Animal Crab Half
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2009-10-13 {LEGO Universe Team} Original part shape
+0 !HISTORY 2010-02-24 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+parts/s/33122s01.dat
+0 ~Animal Starfish Half
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+parts/s/3626cs01.dat
+0 ~Minifig Head - Closed Hollow Stud with Back Surface
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-10-04 [MagFors] used s\3626cs02.dat
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+
+parts/s/3626cs02.dat
+0 ~Minifig Head - Closed Hollow Stud w/o Front and Back Surface
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+
+parts/s/3678bs01.dat
+0 ~Slope Brick 65  2 x  2 x  2 with Centre Tube without Front and Back
+0 Author: Andy Westrate [westrate]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2014-11-26 [MMR1988] Used more prims, changed underside stud to stud4
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/s/4150p09s01.dat
+0 ~Brown Paw Print Pattern for Tile  2 x  2 Round Common - Half
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2023-08-25 [OrionP] Official Update 2023-04
+
+parts/s/4150s01.dat
+0 ~Tile  2 x  2 Round with Cross Underside Stud without Top Face
+0 Author: Andy Westrate [westrate]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-10-15 [westrate] Additional primitive substitutions
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-09-05 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2009-02-28 [tchang] Add 2x4 supplemental conditional lines
+0 !HISTORY 2009-09-22 [anathema] Made more use of primitives
+0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+0 !HISTORY 2011-07-26 [DoomTay] Made more use of primitives
+0 !HISTORY 2012-05-01 [MagFors] Restored previous design, used stud12.dat
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+0 !HISTORY 2014-02-23 [MMR1988] Used 15535s02.dat
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/s/4286s01.dat
+0 ~Slope Brick 33  3 x  1 without Front and Side Faces
+0 Author: Chris Böhnke [KnightOfTarenta]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2026-04-27 [OrionP] Official Update 2026-04
+
+parts/s/43722as01.dat
+0 ~Wing  2 x  3 Right without Chamfer without Studs and Top Face
+0 Author: Donald Sutter [technog]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-09-05 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2023-03-28 [Sirio] Removed top patternable faces; updated description; BFC CCW
+0 !HISTORY 2025-04-27 [OrionP] Official Update 2025-04
+0 !HISTORY 2026-04-26 [MagFors] Renamed from s\43722s01
+0 !HISTORY 2026-05-31 [OrionP] Official Update 2026-05
+
+parts/s/43898s01.dat
+0 ~Dish  3 x  3 without Top Face
+0 Author: John Riley [jriley]
+0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2006-07-19 [WilliamH] Fixed issues with stud2a and stud4
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2011-12-05 [Philo] Added bottom condlines
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2019-05-30 [GeraldLasser] Changed to 48-Segment Primitives
+0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+
+parts/s/469s01.dat
+0 ~Roadsign Clip-on  2 x  2 Round without Front Face
+0 Author: Franklin W. Cain [fwcain]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-09-09 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-07-08 [Philo] BFCed
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+
+parts/s/48995s01.dat
+0 ~Tile  2 x  3 Rounded with Hole without Top Surface
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+0 !HISTORY 2026-03-12 [Blechtaler] used the curved end of 737.dat
+0 !HISTORY 2026-04-27 [OrionP] Official Update 2026-04
+
+parts/s/60616s01.dat
+0 ~Door  1 x  4 x  6 Smooth Hinge
+0 Author: Max Martin Richter [MMR1988]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+parts/s/61678s01.dat
+0 ~Slope Brick Curved  4 x  1 without Top Surface
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+
+parts/s/6179s01.dat
+0 ~Plate  4 x  4 with 4 Studs on One Edge without Top Surface
+0 Author: Vincent Messenet [Cheenzo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+0 !HISTORY 2019-11-02 [MagFors] Corrected parttype
+0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+0 !HISTORY 2020-05-25 [PTadmin] Update description
+0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+
+parts/s/6239s01.dat
+0 ~Tail Shuttle  2 x  6 x  4 without Decorated Surfaces
+0 Author: Johann Eisner [technicbasics]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+
+parts/s/6936s01.dat
+0 ~Tap  1 x  2 with Two Valves - Handle Quarter
+0 Author: Magnus Forsberg [MagFors]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+0 !HISTORY 2018-01-29 [Philo] Used more primitives
+0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+
+parts/s/6936s02.dat
+0 ~Tap  1 x  2 with Two Valves Body
+0 Author: J.C. Tchang [tchang]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2018-01-29 [Philo] Subparted from J.C. Tchang 6936
+0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
+0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
+0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+
+parts/s/90509s01.dat
+0 ~Minifig Ski 6L without Patternable Surfaces
+0 Author: Gerald Lasser [GeraldLasser]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2024-06-04 [GeraldLasser] Subfiled from Orginal Data by MagFors
+0 !HISTORY 2025-07-27 [OrionP] Official Update 2025-07
+
+parts/s/92691s01.dat
+0 ~Bone End
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+parts/s/92842s01.dat
+0 ~Propeller  3 Blade  5.5 Diameter with Technic Peghole Blade
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2014-10-03 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-10-03 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+0 !HISTORY 2021-03-17 [cwdee] Update description
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/s/93083s01.dat
+0 ~Animal Horse Friends Mane
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93083s02.dat
+0 ~Animal Horse Friends Body Structure Right
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93083s03.dat
+0 ~Animal Horse Friends Tail Right
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93083s04.dat
+0 ~Animal Horse Friends Head Right
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93083s05.dat
+0 ~Animal Horse Friends Side Right
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93084p03s01.dat
+0 ~Animal Horse Friends Nose with White Blaze
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93084p03s02.dat
+0 ~Animal Horse Friends Light Blue and White Eyes Pattern
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93084s01.dat
+0 ~Animal Horse Friends Tail Left
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93084s02.dat
+0 ~Animal Horse Friends Body Structure Left
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93084s05.dat
+0 ~Animal Horse Friends Head Left
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93084s06.dat
+0 ~Animal Horse Friends Neck Left
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93084s07.dat
+0 ~Animal Horse Friends Side Left
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2020-12-06 {LEGO/Unity Microgame} Original part shape
+0 !HISTORY 2020-12-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+
+parts/s/93088p01s01.dat
+0 ~Animal Puppy Standing with Bright Light Blue Eyes and Black Nose and Mouth Pattern - Face
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/s/93088s01.dat
+0 ~Animal Puppy Standing Structure
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2020-09-09 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/s/93088s02.dat
+0 ~Animal Puppy Standing Body Side Right
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2020-09-09 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/s/93088s03.dat
+0 ~Animal Puppy Standing Body Side Left
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2020-09-09 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/s/93088s04.dat
+0 ~Animal Puppy Standing Ear Right
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2020-09-09 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/s/93088s05.dat
+0 ~Animal Puppy Standing Ear Left
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2020-09-09 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+
+parts/s/96483s01.dat
+0 ~Plant Flower with  5 Rounded Petals with Pin, Half Petal
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-06-19 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2013-06-19 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+parts/s/96487s01.dat
+0 ~Plant Flower with  5 Serrated Petals with Pin Petal
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+
+parts/s/96490s01.dat
+0 ~Figure Friends Glasses Oval Shaped with Pin - Half
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-12-24 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2012-12-24 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+parts/s/98386p01s01.dat
+0 ~Animal Puppy Walking with Bright Light Blue Eyes and Black Nose and Mouth Pattern - Face Half
+0 Author: Takeshi Takahashi [RainbowDolphin]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+
+parts/s/98386s01.dat
+0 ~Animal Puppy Walking without Face
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2021-02-10 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2022-05-09 [Holly-Wood] Fixed control points, flipped triangles
+0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+
+parts/s/98388p01s01.dat
+0 ~Animal Friends Bird Half Front with Eye Pattern
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-12-07 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-10-03 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/s/98388s01.dat
+0 ~Animal Friends Bird Half without Pattern Area
+0 Author: Philippe Hurbain [Philo]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2013-12-07 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2014-10-03 [Philo] File preparation for LDraw Parts Tracker
+0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+
+parts/u8201.dat
+0 Plate  2 x  8 with Square Underside Studholes
+0 Author: Niels Karsdorp [nielsk]
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
